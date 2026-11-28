@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T16:01:43Z",
+  "updated_at": "2026-11-28T22:32:55Z",
   "stats": {
-    "total": 247,
-    "avg_price": 4304,
+    "total": 245,
+    "avg_price": 4330,
     "min_price": 160,
     "max_price": 45000,
     "cities": [
@@ -835,26 +835,6 @@
         {
           "price": 550,
           "at": "2026-11-25T22:11:41Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Hp n223",
-      "url": "https://tehnoskarb.ua/montor-hp-n223/m5108257",
-      "price_min": 600,
-      "price_max": 600,
-      "city": "Петропавлівська Борщагівка",
-      "addresses": [
-        "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 600,
-          "at": "2026-11-07T22:12:28Z"
         }
       ],
       "category": "Монітори",
@@ -2330,26 +2310,6 @@
         {
           "price": 1730,
           "at": "2026-11-24T18:43:03Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Aoc i2480sx",
-      "url": "https://tehnoskarb.ua/montor-aoc-i2480sx/m5185628",
-      "price_min": 1750,
-      "price_max": 1750,
-      "city": "Буча",
-      "addresses": [
-        "м. Буча, Героїв Майдану вул, 10"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 1750,
-          "at": "2026-11-07T22:12:28Z"
         }
       ],
       "category": "Монітори",
@@ -5604,25 +5564,6 @@
   ],
   "events": [
     {
-      "type": "new",
-      "name": "Монітор Prologix gm2724cqp",
-      "url": "https://tehnoskarb.ua/montor-prologix-gm2724cqp/m5080842",
-      "price": 4900,
-      "city": "Львів",
-      "category": "Монітори",
-      "at": "2026-11-22T00:14:44Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Samsung u32j590u",
-      "url": "https://tehnoskarb.ua/montor-samsung-u32j590u/m5167067",
-      "price_old": 5310,
-      "price_new": 4800,
-      "city": "Одеса",
-      "category": "Монітори",
-      "at": "2026-11-22T07:17:43Z"
-    },
-    {
       "type": "sold",
       "name": "Монітор Samsung s24e480bl",
       "url": "https://tehnoskarb.ua/montor-samsung-s24e480bl/m5201506",
@@ -7521,6 +7462,24 @@
       "city": "Петропавлівська Борщагівка",
       "category": "Монітори",
       "at": "2026-11-28T16:01:19Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Aoc i2480sx",
+      "url": "https://tehnoskarb.ua/montor-aoc-i2480sx/m5185628",
+      "price": 1750,
+      "city": "Буча",
+      "category": "Монітори",
+      "at": "2026-11-28T22:32:47Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Hp n223",
+      "url": "https://tehnoskarb.ua/montor-hp-n223/m5108257",
+      "price": 600,
+      "city": "Петропавлівська Борщагівка",
+      "category": "Монітори",
+      "at": "2026-11-28T22:32:47Z"
     }
   ],
   "config": {
