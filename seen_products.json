@@ -350,7 +350,7 @@
     "addresses": [
       "м. Київ, Срібнокільська вул, 22"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-04T16:01:12Z",
@@ -668,31 +668,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-aoc-u27p2/m5194197": {
-    "name": "Монітор Aoc u27p2",
-    "price_min": 8910,
-    "price_max": 8910,
-    "city": "Крюківщина",
-    "addresses": [
-      "м. Крюківщина, Єдності вул, 2"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 9900,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 8910,
-        "at": "2026-11-24T18:43:03Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-samsung-s23a350n/m5194139": {
     "name": "Монітор Samsung s23a350n",
     "price_min": 1400,
@@ -890,35 +865,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-msi-optix-g27cq4/m5191851": {
-    "name": "Монітор Msi optix g27cq4",
-    "price_min": 4050,
-    "price_max": 4050,
-    "city": "Одеса",
-    "addresses": [
-      "м. Одеса, Заболотного Академіка вул, 52"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 4900,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 4500,
-        "at": "2026-11-08T08:43:22Z"
-      },
-      {
-        "price": 4050,
-        "at": "2026-11-24T18:43:03Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-philips-201e1/m5191509": {
     "name": "Монітор Philips 201e1",
     "price_min": 630,
@@ -994,7 +940,7 @@
     "addresses": [
       "м. Луцьк, Лесі Українки вул, 24"
     ],
-    "offers_count": 2,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1501,31 +1447,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-lg-flatron-e1910s/m5164771": {
-    "name": "Монітор Lg flatron e1910s",
-    "price_min": 490,
-    "price_max": 490,
-    "city": "Конотоп",
-    "addresses": [
-      "м. Конотоп, Миру просп, 10"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 540,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 490,
-        "at": "2026-11-24T18:43:03Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-hp-elitedisplay-s231d/m5164660": {
     "name": "Монітор Hp elitedisplay s231d",
     "price_min": 1640,
@@ -1811,27 +1732,6 @@
     "price_history": [
       {
         "price": 2400,
-        "at": "2026-11-07T22:12:28Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
-  "https://tehnoskarb.ua/montor-samsung-s24f320gai/m5144447": {
-    "name": "Монітор Samsung s24f320gai",
-    "price_min": 3000,
-    "price_max": 3000,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Лук`яненка Левка вул, 21"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 3000,
         "at": "2026-11-07T22:12:28Z"
       }
     ],
@@ -5742,5 +5642,152 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-11-28T06:55:21Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-electronics-w2353v/m5205465": {
+    "name": "Монітор Lg electronics w2353v",
+    "price_min": 840,
+    "price_max": 840,
+    "city": "Коломия",
+    "addresses": [
+      "м. Коломия, Валова вул, 36"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 840,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-22m47d/m5202546": {
+    "name": "Монітор Lg 22m47d",
+    "price_min": 800,
+    "price_max": 800,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Порика Василя просп, 13"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 800,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-22mb65py/m5202547": {
+    "name": "Монітор Lg 22mb65py",
+    "price_min": 900,
+    "price_max": 900,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Порика Василя просп, 13"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 900,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-vc239he/m5189138": {
+    "name": "Монітор Asus vc239he",
+    "price_min": 1920,
+    "price_max": 1920,
+    "city": "Рівне",
+    "addresses": [
+      "м. Рівне, Чорновола В`ячеслава вул, 12-А"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 1920,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
+  },
+  "https://tehnoskarb.ua/montor-aoc-i2480sx/m5185628": {
+    "name": "Монітор Aoc i2480sx",
+    "price_min": 1750,
+    "price_max": 1750,
+    "city": "Буча",
+    "addresses": [
+      "м. Буча, Героїв Майдану вул, 10"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 1750,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-s24r650f/m5072693": {
+    "name": "Монітор Samsung s24r650f",
+    "price_min": 2600,
+    "price_max": 2600,
+    "city": "Вінниця",
+    "addresses": [
+      "м. Вінниця, Коцюбинського Михайла просп, 29"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 2600,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
+  },
+  "https://tehnoskarb.ua/montor-msi-optix-g24c4/m5049855": {
+    "name": "Монітор Msi optix g24c4",
+    "price_min": 3600,
+    "price_max": 3600,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Героїв Полку «Азов» вул, 15/3"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-11-29T13:02:42Z",
+    "price_history": [
+      {
+        "price": 3600,
+        "at": "2026-11-29T13:02:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-11-29T13:02:42Z"
   }
 }
