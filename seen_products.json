@@ -722,31 +722,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-viewsonic-va2026w/m5193392": {
-    "name": "Монітор Viewsonic va2026w",
-    "price_min": 510,
-    "price_max": 510,
-    "city": "Одеса",
-    "addresses": [
-      "м. Одеса, Корольова Академіка вул, 80"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 570,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 510,
-        "at": "2026-11-24T18:43:03Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-aoc-24b3ha2/m5193114": {
     "name": "Монітор Aoc 24b3ha2",
     "price_min": 3600,
@@ -2020,7 +1995,7 @@
     "addresses": [
       "м. Ужгород, Грушевського Михайла вул, 67"
     ],
-    "offers_count": 3,
+    "offers_count": 4,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -5823,27 +5798,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-30T13:07:34Z"
   },
-  "https://tehnoskarb.ua/montor-dell-se2422h/m5122940": {
-    "name": "Монітор Dell se2422h",
-    "price_min": 2950,
-    "price_max": 2950,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Чоколовський б-р, 21"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-30T13:07:34Z",
-    "price_history": [
-      {
-        "price": 2950,
-        "at": "2026-11-30T13:07:34Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-30T13:07:34Z"
-  },
   "https://tehnoskarb.ua/montor-asus-vg279q/m5102098": {
     "name": "Монітор Asus vg279q",
     "price_min": 5040,
@@ -5864,5 +5818,47 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-11-30T13:07:34Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-vh222t/m5205687": {
+    "name": "Монітор Asus vh222t",
+    "price_min": 840,
+    "price_max": 840,
+    "city": "Запоріжжя",
+    "addresses": [
+      "м. Запоріжжя, Ентузіастів вул, 3"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-01T04:04:33Z",
+    "price_history": [
+      {
+        "price": 840,
+        "at": "2026-12-01T04:04:33Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-01T04:04:33Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-s24f320gai/m5144447": {
+    "name": "Монітор Samsung s24f320gai",
+    "price_min": 3000,
+    "price_max": 3000,
+    "city": "Софіївська Борщагівка",
+    "addresses": [
+      "м. Софіївська Борщагівка, Шалімова Академіка вул, 61"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-01T04:04:33Z",
+    "price_history": [
+      {
+        "price": 3000,
+        "at": "2026-12-01T04:04:33Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-01T04:04:33Z"
   }
 }
