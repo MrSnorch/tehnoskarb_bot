@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T19:51:28Z",
+  "updated_at": "2026-12-04T10:08:56Z",
   "stats": {
-    "total": 258,
-    "avg_price": 4294,
+    "total": 260,
+    "avg_price": 4281,
     "min_price": 160,
     "max_price": 45000,
     "cities": [
@@ -1743,6 +1743,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Dell p2213t",
+      "url": "https://tehnoskarb.ua/montor-dell-p2213t/m5029745",
+      "price_min": 990,
+      "price_max": 990,
+      "city": "Івано-Франківськ",
+      "addresses": [
+        "м. Івано-Франківськ, Мазепи Гетьмана вул, 20/1"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-04T10:08:36Z",
+      "price_history": [
+        {
+          "price": 990,
+          "at": "2026-12-04T10:08:36Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung sm t220 ls22twhsuv",
       "url": "https://tehnoskarb.ua/montor-samsung-sm-t220-ls22twhsuv/m5202945",
       "price_min": 1020,
@@ -3009,6 +3029,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Samsung ls22f350fhixci",
+      "url": "https://tehnoskarb.ua/montor-samsung-ls22f350fhixci/m5154566",
+      "price_min": 2400,
+      "price_max": 2400,
+      "city": "Луцьк",
+      "addresses": [
+        "м. Луцьк, Соборності просп, 38"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-04T10:08:36Z",
+      "price_history": [
+        {
+          "price": 2400,
+          "at": "2026-12-04T10:08:36Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Acer g246hyl",
       "url": "https://tehnoskarb.ua/montor-acer-g246hyl/m5192328",
       "price_min": 2430,
@@ -3621,7 +3661,7 @@
       "addresses": [
         "м. Одеса, Корольова Академіка вул, 80"
       ],
-      "offers": 4,
+      "offers": 5,
       "first_seen": "2026-11-07T22:12:28Z",
       "price_history": [
         {
@@ -5088,34 +5128,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Msi optix mag274qrf-qd e2",
-      "url": "https://tehnoskarb.ua/montor-msi-optix-mag274qrf-qd-e2/m5196960",
-      "price_min": 10110,
-      "price_max": 10110,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Білоруська вул, 8"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-14T16:31:16Z",
-      "price_history": [
-        {
-          "price": 10110,
-          "at": "2026-11-14T16:31:16Z"
-        },
-        {
-          "price": 7680,
-          "at": "2026-11-17T10:30:03Z"
-        },
-        {
-          "price": 10110,
-          "at": "2026-11-23T11:03:52Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Benq xl2540k",
       "url": "https://tehnoskarb.ua/montor-benq-xl2540k/m5018488",
       "price_min": 10120,
@@ -5328,6 +5340,26 @@
         {
           "price": 11800,
           "at": "2026-11-04T22:03:35Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Asus tuf gaming vg34vql1b",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg34vql1b/m5206604",
+      "price_min": 12000,
+      "price_max": 12000,
+      "city": "Ужгород",
+      "addresses": [
+        "м. Ужгород, Мукачівська вул, 2"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-04T10:08:36Z",
+      "price_history": [
+        {
+          "price": 12000,
+          "at": "2026-12-04T10:08:36Z"
         }
       ],
       "category": "Монітори",
@@ -5829,46 +5861,6 @@
     }
   ],
   "events": [
-    {
-      "type": "drop",
-      "name": "Монітор Lenovo legion h24238fr0",
-      "url": "https://tehnoskarb.ua/montor-lenovo-legion-h24238fr0/m5192256",
-      "price_old": 3900,
-      "price_new": 3510,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Philips 220bw",
-      "url": "https://tehnoskarb.ua/montor-philips-220bw/m5192010",
-      "price_old": 500,
-      "price_new": 450,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Msi optix g27cq4",
-      "url": "https://tehnoskarb.ua/montor-msi-optix-g27cq4/m5191851",
-      "price_old": 4500,
-      "price_new": 4050,
-      "city": "Одеса",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Philips 201e1",
-      "url": "https://tehnoskarb.ua/montor-philips-201e1/m5191509",
-      "price_old": 700,
-      "price_new": 630,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
     {
       "type": "drop",
       "name": "Монітор Dell p2422hewo",
@@ -7723,6 +7715,42 @@
       "city": "Київ",
       "category": "Монітори",
       "at": "2026-12-03T19:50:33Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Msi optix mag274qrf-qd e2",
+      "url": "https://tehnoskarb.ua/montor-msi-optix-mag274qrf-qd-e2/m5196960",
+      "price": 10110,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-04T10:08:36Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Asus tuf gaming vg34vql1b",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg34vql1b/m5206604",
+      "price": 12000,
+      "city": "Ужгород",
+      "category": "Монітори",
+      "at": "2026-12-04T10:08:36Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Samsung ls22f350fhixci",
+      "url": "https://tehnoskarb.ua/montor-samsung-ls22f350fhixci/m5154566",
+      "price": 2400,
+      "city": "Луцьк",
+      "category": "Монітори",
+      "at": "2026-12-04T10:08:36Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Dell p2213t",
+      "url": "https://tehnoskarb.ua/montor-dell-p2213t/m5029745",
+      "price": 990,
+      "city": "Івано-Франківськ",
+      "category": "Монітори",
+      "at": "2026-12-04T10:08:36Z"
     }
   ],
   "config": {
