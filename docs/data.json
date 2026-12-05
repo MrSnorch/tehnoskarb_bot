@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T19:22:02Z",
+  "updated_at": "2026-12-05T01:59:46Z",
   "stats": {
-    "total": 253,
-    "avg_price": 4149,
+    "total": 254,
+    "avg_price": 4141,
     "min_price": 160,
     "max_price": 45000,
     "cities": [
@@ -2714,6 +2714,26 @@
         {
           "price": 2080,
           "at": "2026-11-24T18:43:03Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Lenovo t24i-10 thinkvision",
+      "url": "https://tehnoskarb.ua/montor-lenovo-t24i-10-thinkvision/m5206464",
+      "price_min": 2100,
+      "price_max": 2100,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Чоколовський б-р, 21"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-05T01:59:35Z",
+      "price_history": [
+        {
+          "price": 2100,
+          "at": "2026-12-05T01:59:35Z"
         }
       ],
       "category": "Монітори",
@@ -5706,16 +5726,6 @@
   "events": [
     {
       "type": "drop",
-      "name": "Монітор Viewsonic va2261-2",
-      "url": "https://tehnoskarb.ua/montor-viewsonic-va2261-2/m5170734",
-      "price_old": 830,
-      "price_new": 750,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
-    {
-      "type": "drop",
       "name": "Монітор Fujitsu l22t-2",
       "url": "https://tehnoskarb.ua/montor-fujitsu-l22t-2/m5169037",
       "price_old": 470,
@@ -7582,6 +7592,15 @@
       "city": "Київ",
       "category": "Монітори",
       "at": "2026-12-04T19:21:23Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Lenovo t24i-10 thinkvision",
+      "url": "https://tehnoskarb.ua/montor-lenovo-t24i-10-thinkvision/m5206464",
+      "price": 2100,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-05T01:59:35Z"
     }
   ],
   "config": {
