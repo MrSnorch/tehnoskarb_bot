@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T19:08:56Z",
+  "updated_at": "2026-12-06T01:07:04Z",
   "stats": {
-    "total": 260,
-    "avg_price": 4221,
+    "total": 261,
+    "avg_price": 4206,
     "min_price": 160,
     "max_price": 45000,
     "cities": [
@@ -407,6 +407,26 @@
         {
           "price": 350,
           "at": "2026-11-24T18:43:03Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Acer al1716f",
+      "url": "https://tehnoskarb.ua/montor-acer-al1716f/m5143737",
+      "price_min": 360,
+      "price_max": 360,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Гришка Михайла вул, 6а"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-06T01:06:52Z",
+      "price_history": [
+        {
+          "price": 360,
+          "at": "2026-12-06T01:06:52Z"
         }
       ],
       "category": "Монітори",
@@ -5850,16 +5870,6 @@
   "events": [
     {
       "type": "drop",
-      "name": "Монітор Dell se2222h",
-      "url": "https://tehnoskarb.ua/montor-dell-se2222h/m5132196",
-      "price_old": 2780,
-      "price_new": 2500,
-      "city": "Крюківщина",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
-    {
-      "type": "drop",
       "name": "Монітор Lg w1943ss",
       "url": "https://tehnoskarb.ua/montor-lg-w1943ss/m5124297",
       "price_old": 330,
@@ -7711,6 +7721,15 @@
       "city": "Київ",
       "category": "Монітори",
       "at": "2026-12-05T19:08:28Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Acer al1716f",
+      "url": "https://tehnoskarb.ua/montor-acer-al1716f/m5143737",
+      "price": 360,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-06T01:06:52Z"
     }
   ],
   "config": {
