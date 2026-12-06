@@ -707,8 +707,8 @@
   },
   "https://tehnoskarb.ua/montor-aoc-24b3ha2/m5193114": {
     "name": "Монітор Aoc 24b3ha2",
-    "price_min": 3600,
-    "price_max": 3600,
+    "price_min": 3300,
+    "price_max": 3300,
     "city": "Софіївська Борщагівка",
     "addresses": [
       "м. Софіївська Борщагівка, Шалімова Академіка вул, 61"
@@ -725,6 +725,10 @@
       {
         "price": 3600,
         "at": "2026-11-20T08:11:46Z"
+      },
+      {
+        "price": 3300,
+        "at": "2026-12-06T09:17:43Z"
       }
     ],
     "details_failures": 0,
@@ -2276,13 +2280,13 @@
   "https://tehnoskarb.ua/montor-samsung-s24e450bl/m5085465": {
     "name": "Монітор Samsung s24e450bl",
     "price_min": 1320,
-    "price_max": 1400,
+    "price_max": 1320,
     "city": "Київ",
     "addresses": [
       "м. Київ, Щербаківського Данила вул, 45",
       "м. Київ, Юри Гната вул, 11"
     ],
-    "offers_count": 3,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -5712,12 +5716,12 @@
   "https://tehnoskarb.ua/montor-samsung-ls22f350fhixci/m5154566": {
     "name": "Монітор Samsung ls22f350fhixci",
     "price_min": 2400,
-    "price_max": 2400,
+    "price_max": 2690,
     "city": "Луцьк",
     "addresses": [
       "м. Луцьк, Соборності просп, 38"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-12-04T10:08:36Z",
@@ -5961,27 +5965,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-05T10:30:59Z"
   },
-  "https://tehnoskarb.ua/montor-apple-thunderbolt-display-27/m5206784": {
-    "name": "Монітор Apple thunderbolt display 27",
-    "price_min": 3900,
-    "price_max": 5900,
-    "city": "Запоріжжя",
-    "addresses": [
-      "м. Запоріжжя, Соборний просп, 224"
-    ],
-    "offers_count": 2,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-05T19:08:28Z",
-    "price_history": [
-      {
-        "price": 3900,
-        "at": "2026-12-05T19:08:28Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-05T19:08:28Z"
-  },
   "https://tehnoskarb.ua/montor-samsung-s23e650d/m5200776": {
     "name": "Монітор Samsung s23e650d",
     "price_min": 1700,
@@ -6065,5 +6048,68 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-06T01:06:52Z"
+  },
+  "https://tehnoskarb.ua/montor-acer-b243pwl/m5206884": {
+    "name": "Монітор Acer b243pwl",
+    "price_min": 1700,
+    "price_max": 1700,
+    "city": "Шептицький",
+    "addresses": [
+      "м. Шептицький, Шевченка Тараса просп, 10"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-06T09:17:43Z",
+    "price_history": [
+      {
+        "price": 1700,
+        "at": "2026-12-06T09:17:43Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-06T09:17:43Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-s27bg400e/m5130074": {
+    "name": "Монітор Samsung s27bg400e",
+    "price_min": 5100,
+    "price_max": 5100,
+    "city": "Полтава",
+    "addresses": [
+      "м. Полтава, Небесної Сотні вул, 61"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-06T09:17:43Z",
+    "price_history": [
+      {
+        "price": 5100,
+        "at": "2026-12-06T09:17:43Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-06T09:17:43Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-2333hd/m5066774": {
+    "name": "Монітор Samsung 2333hd",
+    "price_min": 1600,
+    "price_max": 1600,
+    "city": "Шептицький",
+    "addresses": [
+      "м. Шептицький, Шевченка Тараса просп, 10"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-06T09:17:43Z",
+    "price_history": [
+      {
+        "price": 1600,
+        "at": "2026-12-06T09:17:43Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-06T09:17:43Z"
   }
 }
