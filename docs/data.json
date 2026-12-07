@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T18:06:58Z",
+  "updated_at": "2026-12-07T00:32:03Z",
   "stats": {
-    "total": 260,
-    "avg_price": 4302,
+    "total": 259,
+    "avg_price": 4253,
     "min_price": 160,
     "max_price": 45000,
     "cities": [
@@ -4986,6 +4986,30 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Samsung odyssey g5 ls32cg550",
+      "url": "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls32cg550/m5157125",
+      "price_min": 7600,
+      "price_max": 8400,
+      "city": "Софіївська Борщагівка",
+      "addresses": [
+        "м. Софіївська Борщагівка, Шалімова Академіка вул, 61"
+      ],
+      "offers": 2,
+      "first_seen": "2026-11-18T18:43:02Z",
+      "price_history": [
+        {
+          "price": 8400,
+          "at": "2026-11-18T18:43:02Z"
+        },
+        {
+          "price": 7600,
+          "at": "2026-12-07T00:31:54Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Hp omen 27qs",
       "url": "https://tehnoskarb.ua/montor-hp-omen-27qs/m5182774",
       "price_min": 8010,
@@ -5047,26 +5071,6 @@
         {
           "price": 8100,
           "at": "2026-11-25T12:32:54Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Samsung odyssey g5 ls32cg550",
-      "url": "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls32cg550/m5157125",
-      "price_min": 8400,
-      "price_max": 8400,
-      "city": "Софіївська Борщагівка",
-      "addresses": [
-        "м. Софіївська Борщагівка, Шалімова Академіка вул, 61"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-18T18:43:02Z",
-      "price_history": [
-        {
-          "price": 8400,
-          "at": "2026-11-18T18:43:02Z"
         }
       ],
       "category": "Монітори",
@@ -5596,30 +5600,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Asus proart pa329cv",
-      "url": "https://tehnoskarb.ua/montor-asus-proart-pa329cv/m5093621",
-      "price_min": 16000,
-      "price_max": 16000,
-      "city": "Львів",
-      "addresses": [
-        "м. Львів, Промислова вул, 50/52"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 18000,
-          "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 16000,
-          "at": "2026-11-18T18:43:02Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Samsung odyssey oled g6 s27dg612si",
       "url": "https://tehnoskarb.ua/montor-samsung-odyssey-oled-g6-s27dg612si/m5195219",
       "price_min": 17820,
@@ -5858,26 +5838,6 @@
     }
   ],
   "events": [
-    {
-      "type": "drop",
-      "name": "Монітор Asus tuf gaming vg27aq1a",
-      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aq1a/m5050111",
-      "price_old": 7020,
-      "price_new": 6320,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Samsung e1920",
-      "url": "https://tehnoskarb.ua/montor-samsung-e1920/m5047217",
-      "price_old": 390,
-      "price_new": 350,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-11-24T18:43:03Z"
-    },
     {
       "type": "drop",
       "name": "Монітор Aoc c24g1",
@@ -7709,6 +7669,25 @@
       "city": "Вишневе",
       "category": "Монітори",
       "at": "2026-12-06T18:06:26Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Asus proart pa329cv",
+      "url": "https://tehnoskarb.ua/montor-asus-proart-pa329cv/m5093621",
+      "price": 16000,
+      "city": "Львів",
+      "category": "Монітори",
+      "at": "2026-12-07T00:31:54Z"
+    },
+    {
+      "type": "drop",
+      "name": "Монітор Samsung odyssey g5 ls32cg550",
+      "url": "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls32cg550/m5157125",
+      "price_old": 8400,
+      "price_new": 7600,
+      "city": "Софіївська Борщагівка",
+      "category": "Монітори",
+      "at": "2026-12-07T00:31:54Z"
     }
   ],
   "config": {

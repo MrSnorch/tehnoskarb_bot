@@ -2227,31 +2227,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-asus-proart-pa329cv/m5093621": {
-    "name": "Монітор Asus proart pa329cv",
-    "price_min": 16000,
-    "price_max": 16000,
-    "city": "Львів",
-    "addresses": [
-      "м. Львів, Промислова вул, 50/52"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 18000,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 16000,
-        "at": "2026-11-18T18:43:02Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-acer-v203hb/m5085808": {
     "name": "Монітор Acer v203hb",
     "price_min": 740,
@@ -3849,13 +3824,13 @@
   },
   "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls32cg550/m5157125": {
     "name": "Монітор Samsung odyssey g5 ls32cg550",
-    "price_min": 8400,
+    "price_min": 7600,
     "price_max": 8400,
     "city": "Софіївська Борщагівка",
     "addresses": [
       "м. Софіївська Борщагівка, Шалімова Академіка вул, 61"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-18T18:43:02Z",
@@ -3863,6 +3838,10 @@
       {
         "price": 8400,
         "at": "2026-11-18T18:43:02Z"
+      },
+      {
+        "price": 7600,
+        "at": "2026-12-07T00:31:54Z"
       }
     ],
     "details_failures": 0,
