@@ -958,7 +958,7 @@
   },
   "https://tehnoskarb.ua/montor-asus-vt229h/m5187011": {
     "name": "Монітор Asus vt229h",
-    "price_min": 8100,
+    "price_min": 7300,
     "price_max": 10320,
     "city": "Київ",
     "addresses": [
@@ -995,6 +995,10 @@
       {
         "price": 8100,
         "at": "2026-11-25T12:32:54Z"
+      },
+      {
+        "price": 7300,
+        "at": "2026-12-08T10:17:17Z"
       }
     ],
     "details_failures": 0,
@@ -2234,13 +2238,13 @@
   "https://tehnoskarb.ua/montor-samsung-s24e450bl/m5085465": {
     "name": "Монітор Samsung s24e450bl",
     "price_min": 1320,
-    "price_max": 1320,
+    "price_max": 1760,
     "city": "Київ",
     "addresses": [
       "м. Київ, Щербаківського Данила вул, 45",
       "м. Київ, Юри Гната вул, 11"
     ],
-    "offers_count": 2,
+    "offers_count": 3,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -5124,27 +5128,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-29T13:02:42Z"
   },
-  "https://tehnoskarb.ua/montor-acer-x233h-a/m5205443": {
-    "name": "Монітор Acer x233h a",
-    "price_min": 1200,
-    "price_max": 1200,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Чоколовський б-р, 21"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-29T21:25:13Z",
-    "price_history": [
-      {
-        "price": 1200,
-        "at": "2026-11-29T21:25:13Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-29T21:25:13Z"
-  },
   "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg34vq3b/m5180109": {
     "name": "Монітор Asus tuf gaming vg34vq3b",
     "price_min": 11100,
@@ -5500,27 +5483,6 @@
     "price_history": [
       {
         "price": 520,
-        "at": "2026-12-03T19:50:33Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-03T19:50:33Z"
-  },
-  "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg279qm/m5180418": {
-    "name": "Монітор Asus tuf gaming vg279qm",
-    "price_min": 6500,
-    "price_max": 6500,
-    "city": "Ужгород",
-    "addresses": [
-      "м. Ужгород, Мукачівська вул, 2"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-03T19:50:33Z",
-    "price_history": [
-      {
-        "price": 6500,
         "at": "2026-12-03T19:50:33Z"
       }
     ],
