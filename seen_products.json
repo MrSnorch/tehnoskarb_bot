@@ -967,7 +967,7 @@
       "м. Луцьк, Лесі Українки вул, 24",
       "м. Ужгород, Мукачівська вул, 2"
     ],
-    "offers_count": 3,
+    "offers_count": 4,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -2964,7 +2964,7 @@
     "addresses": [
       "м. Мукачево, Мостова вул, 1/2"
     ],
-    "offers_count": 2,
+    "offers_count": 3,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-09T23:30:39Z",
@@ -4171,12 +4171,12 @@
   "https://tehnoskarb.ua/montor-asus-rog-swift-oled-pg27ucdm/m5195259": {
     "name": "Монітор Asus rog swift oled pg27ucdm",
     "price_min": 35910,
-    "price_max": 35910,
+    "price_max": 41400,
     "city": "Петропавлівська Борщагівка",
     "addresses": [
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-21T12:54:57Z",
@@ -6126,5 +6126,68 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-08T22:00:59Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-vh222t/m5205687": {
+    "name": "Монітор Asus vh222t",
+    "price_min": 840,
+    "price_max": 840,
+    "city": "Петропавлівська Борщагівка",
+    "addresses": [
+      "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-09T06:59:26Z",
+    "price_history": [
+      {
+        "price": 840,
+        "at": "2026-12-09T06:59:26Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-09T06:59:26Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-27up850n-w/m5170429": {
+    "name": "Монітор Lg 27up850n-w",
+    "price_min": 10170,
+    "price_max": 10170,
+    "city": "Львів",
+    "addresses": [
+      "м. Львів, Промислова вул, 50/52"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-09T06:59:26Z",
+    "price_history": [
+      {
+        "price": 10170,
+        "at": "2026-12-09T06:59:26Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-09T06:59:26Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-s24f350fhi/m5102117": {
+    "name": "Монітор Samsung s24f350fhi",
+    "price_min": 2160,
+    "price_max": 2160,
+    "city": "Петропавлівська Борщагівка",
+    "addresses": [
+      "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-09T06:59:26Z",
+    "price_history": [
+      {
+        "price": 2160,
+        "at": "2026-12-09T06:59:26Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-09T06:59:26Z"
   }
 }
