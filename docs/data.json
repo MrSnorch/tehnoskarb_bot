@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T15:58:17Z",
+  "updated_at": "2026-12-17T20:27:55Z",
   "stats": {
-    "total": 260,
-    "avg_price": 4282,
+    "total": 257,
+    "avg_price": 4300,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -39,7 +39,6 @@
       "Рівне",
       "Сокаль",
       "Софіївська Борщагівка",
-      "Стрий",
       "Суми",
       "Тернопіль",
       "Ужгород",
@@ -2404,26 +2403,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Philips 247e3l",
-      "url": "https://tehnoskarb.ua/montor-philips-247e3l/m5207612",
-      "price_min": 1630,
-      "price_max": 1630,
-      "city": "Кам`янське",
-      "addresses": [
-        "м. Кам`янське, Ринкова вул, 4"
-      ],
-      "offers": 1,
-      "first_seen": "2026-12-11T21:15:15Z",
-      "price_history": [
-        {
-          "price": 1630,
-          "at": "2026-12-11T21:15:15Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Lg e2441t",
       "url": "https://tehnoskarb.ua/montor-lg-e2441t/m5096602",
       "price_min": 1640,
@@ -3274,26 +3253,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Acer kg241q",
-      "url": "https://tehnoskarb.ua/montor-acer-kg241q/m5201074",
-      "price_min": 2540,
-      "price_max": 2540,
-      "city": "Стрий",
-      "addresses": [
-        "м. Стрий, Валова вул, 2/2"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-01T20:59:14Z",
-      "price_history": [
-        {
-          "price": 2540,
-          "at": "2026-11-01T20:59:14Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Samsung s24f320gai",
       "url": "https://tehnoskarb.ua/montor-samsung-s24f320gai/m5144447",
       "price_min": 2540,
@@ -3370,44 +3329,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Philips 243v7q",
-      "url": "https://tehnoskarb.ua/montor-philips-243v7q/m5141771",
-      "price_min": 2570,
-      "price_max": 2850,
-      "city": "Долина",
-      "addresses": [
-        "м. Долина, Хмельницького Богдана вул, 13",
-        "м. Кропивницький, Соборна вул, 3",
-        "м. Запоріжжя, Соборний просп, 224"
-      ],
-      "offers": 5,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 2140,
-          "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 2850,
-          "at": "2026-11-19T18:02:08Z"
-        },
-        {
-          "price": 2570,
-          "at": "2026-11-24T18:43:03Z"
-        },
-        {
-          "price": 2140,
-          "at": "2026-11-25T22:11:41Z"
-        },
-        {
-          "price": 2570,
-          "at": "2026-11-28T16:01:19Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Samsung ls24r350fhixci",
       "url": "https://tehnoskarb.ua/montor-samsung-ls24r350fhixci/m5138339",
       "price_min": 2580,
@@ -3466,6 +3387,48 @@
         {
           "price": 2640,
           "at": "2026-11-07T22:12:28Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Philips 243v7q",
+      "url": "https://tehnoskarb.ua/montor-philips-243v7q/m5141771",
+      "price_min": 2655,
+      "price_max": 2850,
+      "city": "Долина",
+      "addresses": [
+        "м. Долина, Хмельницького Богдана вул, 13",
+        "м. Кропивницький, Соборна вул, 3",
+        "м. Запоріжжя, Соборний просп, 224"
+      ],
+      "offers": 4,
+      "first_seen": "2026-11-07T22:12:28Z",
+      "price_history": [
+        {
+          "price": 2140,
+          "at": "2026-11-07T22:12:28Z"
+        },
+        {
+          "price": 2850,
+          "at": "2026-11-19T18:02:08Z"
+        },
+        {
+          "price": 2570,
+          "at": "2026-11-24T18:43:03Z"
+        },
+        {
+          "price": 2140,
+          "at": "2026-11-25T22:11:41Z"
+        },
+        {
+          "price": 2570,
+          "at": "2026-11-28T16:01:19Z"
+        },
+        {
+          "price": 2655,
+          "at": "2026-12-17T20:27:42Z"
         }
       ],
       "category": "Монітори",
@@ -3828,7 +3791,7 @@
       "addresses": [
         "м. Київ, Княжий Затон вул, 2/30"
       ],
-      "offers": 7,
+      "offers": 6,
       "first_seen": "2026-11-25T02:57:22Z",
       "price_history": [
         {
@@ -4239,46 +4202,6 @@
         {
           "price": 3870,
           "at": "2026-12-10T10:40:12Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Asus vy249hf-w",
-      "url": "https://tehnoskarb.ua/montor-asus-vy249hf-w/m5194053",
-      "price_min": 3900,
-      "price_max": 3900,
-      "city": "Петропавлівська Борщагівка",
-      "addresses": [
-        "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-21T12:54:57Z",
-      "price_history": [
-        {
-          "price": 3880,
-          "at": "2026-11-21T12:54:57Z"
-        },
-        {
-          "price": 3490,
-          "at": "2026-11-24T18:43:03Z"
-        },
-        {
-          "price": 3900,
-          "at": "2026-12-04T19:21:23Z"
-        },
-        {
-          "price": 3490,
-          "at": "2026-12-07T09:33:50Z"
-        },
-        {
-          "price": 3140,
-          "at": "2026-12-11T04:13:07Z"
-        },
-        {
-          "price": 3900,
-          "at": "2026-12-13T18:16:10Z"
         }
       ],
       "category": "Монітори",
@@ -6079,42 +6002,6 @@
     }
   ],
   "events": [
-    {
-      "type": "new",
-      "name": "Монітор Lg 27up850n-w",
-      "url": "https://tehnoskarb.ua/montor-lg-27up850n-w/m5170429",
-      "price": 10170,
-      "city": "Львів",
-      "category": "Монітори",
-      "at": "2026-12-09T06:59:26Z"
-    },
-    {
-      "type": "new",
-      "name": "Монітор Samsung s24f350fhi",
-      "url": "https://tehnoskarb.ua/montor-samsung-s24f350fhi/m5102117",
-      "price": 2160,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-12-09T06:59:26Z"
-    },
-    {
-      "type": "sold",
-      "name": "Монітор Samsung smart m7 m70f",
-      "url": "https://tehnoskarb.ua/montor-samsung-smart-m7-m70f/m5201813",
-      "price": 11800,
-      "city": "Обухів",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
-      "type": "sold",
-      "name": "Монітор Aoc e2260/ 215lm",
-      "url": "https://tehnoskarb.ua/montor-aoc-e2260-215lm/m5201609",
-      "price": 1200,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
     {
       "type": "sold",
       "name": "Монітор Lg e1960",
@@ -7951,6 +7838,43 @@
       "city": "Одеса",
       "category": "Монітори",
       "at": "2026-12-17T15:58:00Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Acer kg241q",
+      "url": "https://tehnoskarb.ua/montor-acer-kg241q/m5201074",
+      "price": 2540,
+      "city": "Стрий",
+      "category": "Монітори",
+      "at": "2026-12-17T20:27:42Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Asus vy249hf-w",
+      "url": "https://tehnoskarb.ua/montor-asus-vy249hf-w/m5194053",
+      "price": 3900,
+      "city": "Петропавлівська Борщагівка",
+      "category": "Монітори",
+      "at": "2026-12-17T20:27:42Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Philips 247e3l",
+      "url": "https://tehnoskarb.ua/montor-philips-247e3l/m5207612",
+      "price": 1630,
+      "city": "Кам`янське",
+      "category": "Монітори",
+      "at": "2026-12-17T20:27:42Z"
+    },
+    {
+      "type": "rise",
+      "name": "Монітор Philips 243v7q",
+      "url": "https://tehnoskarb.ua/montor-philips-243v7q/m5141771",
+      "price_old": 2570,
+      "price_new": 2655,
+      "city": "Долина",
+      "category": "Монітори",
+      "at": "2026-12-17T20:27:42Z"
     }
   ],
   "config": {
