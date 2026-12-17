@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T02:41:17Z",
+  "updated_at": "2026-12-17T09:24:09Z",
   "stats": {
-    "total": 256,
-    "avg_price": 4283,
+    "total": 259,
+    "avg_price": 4288,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -2179,6 +2179,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Dell p2314ht",
+      "url": "https://tehnoskarb.ua/montor-dell-p2314ht/m5159268",
+      "price_min": 1300,
+      "price_max": 1300,
+      "city": "Крюківщина",
+      "addresses": [
+        "м. Крюківщина, Єдності вул, 2"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-17T09:23:50Z",
+      "price_history": [
+        {
+          "price": 1300,
+          "at": "2026-12-17T09:23:50Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung s24e450bl",
       "url": "https://tehnoskarb.ua/montor-samsung-s24e450bl/m5085465",
       "price_min": 1320,
@@ -3209,6 +3229,26 @@
         {
           "price": 2500,
           "at": "2026-12-07T09:33:50Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Dell u2415b",
+      "url": "https://tehnoskarb.ua/montor-dell-u2415b/m5094796",
+      "price_min": 2530,
+      "price_max": 2530,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Заболотного Академіка вул, 20А"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-17T09:23:50Z",
+      "price_history": [
+        {
+          "price": 2530,
+          "at": "2026-12-17T09:23:50Z"
         }
       ],
       "category": "Монітори",
@@ -5363,6 +5403,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Msi g274qpx",
+      "url": "https://tehnoskarb.ua/montor-msi-g274qpx/m5199657",
+      "price_min": 10500,
+      "price_max": 10500,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Заболотного Академіка вул, 20А"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-17T09:23:50Z",
+      "price_history": [
+        {
+          "price": 10500,
+          "at": "2026-12-17T09:23:50Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Asus tuf gaming vg27aqml1a",
       "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aqml1a/m5195228",
       "price_min": 10600,
@@ -5996,35 +6056,6 @@
     }
   ],
   "events": [
-    {
-      "type": "new",
-      "name": "Монітор Security Tft Monitor cmd430b",
-      "url": "https://tehnoskarb.ua/portativnijj-montor-security-tft-monitor-cmd430b/m5206347",
-      "price": 400,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-08T22:00:59Z"
-    },
-    {
-      "type": "rise",
-      "name": "Монітор Lenovo thinkvision t24i-2l",
-      "url": "https://tehnoskarb.ua/montor-lenovo-thinkvision-t24i-2l/m5204881",
-      "price_old": 2800,
-      "price_new": 2900,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-08T22:00:59Z"
-    },
-    {
-      "type": "rise",
-      "name": "Монітор Samsung odyssey g5 ls32cg550",
-      "url": "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls32cg550/m5157125",
-      "price_old": 7600,
-      "price_new": 8400,
-      "city": "Софіївська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-12-08T22:00:59Z"
-    },
     {
       "type": "new",
       "name": "Монітор Samsung 943sn",
@@ -7869,6 +7900,33 @@
       "city": "Івано-Франківськ",
       "category": "Монітори",
       "at": "2026-12-16T22:05:47Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Msi g274qpx",
+      "url": "https://tehnoskarb.ua/montor-msi-g274qpx/m5199657",
+      "price": 10500,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-17T09:23:50Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Dell p2314ht",
+      "url": "https://tehnoskarb.ua/montor-dell-p2314ht/m5159268",
+      "price": 1300,
+      "city": "Крюківщина",
+      "category": "Монітори",
+      "at": "2026-12-17T09:23:50Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Dell u2415b",
+      "url": "https://tehnoskarb.ua/montor-dell-u2415b/m5094796",
+      "price": 2530,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-17T09:23:50Z"
     }
   ],
   "config": {
