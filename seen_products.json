@@ -1493,27 +1493,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-dell-ultrasharp-1905fp/m5131285": {
-    "name": "Монітор Dell ultrasharp 1905fp",
-    "price_min": 860,
-    "price_max": 860,
-    "city": "Калуш",
-    "addresses": [
-      "м. Калуш, Хмельницького Богдана вул, 21"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 860,
-        "at": "2026-11-07T22:12:28Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls27cg550/m5130316": {
     "name": "Монітор Samsung odyssey g5 ls27cg550",
     "price_min": 5590,
@@ -2279,7 +2258,7 @@
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14",
       "м. Київ, Братства Тарасівців вул, 2А"
     ],
-    "offers_count": 4,
+    "offers_count": 3,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -5718,13 +5697,13 @@
   },
   "https://tehnoskarb.ua/montor-samsung-c27r500fhi/m5200371": {
     "name": "Монітор Samsung c27r500fhi",
-    "price_min": 3600,
+    "price_min": 3910,
     "price_max": 3910,
     "city": "Одеса",
     "addresses": [
       "м. Одеса, Корольова Академіка вул, 80"
     ],
-    "offers_count": 2,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-12-14T08:09:32Z",
@@ -5736,6 +5715,10 @@
       {
         "price": 3600,
         "at": "2026-12-15T05:31:04Z"
+      },
+      {
+        "price": 3910,
+        "at": "2026-12-17T15:58:00Z"
       }
     ],
     "details_failures": 0,
@@ -6252,5 +6235,47 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-17T09:23:50Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-l1933s/m5208453": {
+    "name": "Монітор Lg l1933s",
+    "price_min": 550,
+    "price_max": 550,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Січових Стрільців вул, 76"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-17T15:58:00Z",
+    "price_history": [
+      {
+        "price": 550,
+        "at": "2026-12-17T15:58:00Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-17T15:58:00Z"
+  },
+  "https://tehnoskarb.ua/montor-benq-xl2411-b/m5207785": {
+    "name": "Монітор Benq xl2411-b",
+    "price_min": 2500,
+    "price_max": 2500,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Братства Тарасівців вул, 2А"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-17T15:58:00Z",
+    "price_history": [
+      {
+        "price": 2500,
+        "at": "2026-12-17T15:58:00Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-17T15:58:00Z"
   }
 }
