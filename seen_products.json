@@ -1421,7 +1421,7 @@
     "addresses": [
       "м. Одеса, Корольова Академіка вул, 80"
     ],
-    "offers_count": 5,
+    "offers_count": 4,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -2234,14 +2234,14 @@
   },
   "https://tehnoskarb.ua/montor-dell-u2412m/m5000090": {
     "name": "Монітор Dell u2412m",
-    "price_min": 1360,
+    "price_min": 1510,
     "price_max": 1510,
     "city": "Петропавлівська Борщагівка",
     "addresses": [
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14",
       "м. Київ, Братства Тарасівців вул, 2А"
     ],
-    "offers_count": 3,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -2257,6 +2257,10 @@
       {
         "price": 1360,
         "at": "2026-11-24T18:43:03Z"
+      },
+      {
+        "price": 1510,
+        "at": "2026-12-18T10:58:33Z"
       }
     ],
     "details_failures": 0,
@@ -3703,7 +3707,7 @@
     "addresses": [
       "м. Київ, Княжий Затон вул, 2/30"
     ],
-    "offers_count": 6,
+    "offers_count": 5,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-25T02:57:22Z",
@@ -5597,13 +5601,13 @@
   },
   "https://tehnoskarb.ua/montor-samsung-c27r500fhi/m5200371": {
     "name": "Монітор Samsung c27r500fhi",
-    "price_min": 3910,
+    "price_min": 3700,
     "price_max": 3910,
     "city": "Одеса",
     "addresses": [
       "м. Одеса, Корольова Академіка вул, 80"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-12-14T08:09:32Z",
@@ -5619,6 +5623,10 @@
       {
         "price": 3910,
         "at": "2026-12-17T15:58:00Z"
+      },
+      {
+        "price": 3700,
+        "at": "2026-12-18T10:58:33Z"
       }
     ],
     "details_failures": 0,
@@ -6177,5 +6185,47 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-17T15:58:00Z"
+  },
+  "https://tehnoskarb.ua/montor-hp-envy-27-display/m5208689": {
+    "name": "Монітор Hp envy 27 display",
+    "price_min": 3800,
+    "price_max": 3800,
+    "city": "Вінниця",
+    "addresses": [
+      "м. Вінниця, Героїв Нацгвардії вул, 44"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-18T10:58:33Z",
+    "price_history": [
+      {
+        "price": 3800,
+        "at": "2026-12-18T10:58:33Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-18T10:58:33Z"
+  },
+  "https://tehnoskarb.ua/montor-philips-247e3l/m5207612": {
+    "name": "Монітор Philips 247e3l",
+    "price_min": 1630,
+    "price_max": 1630,
+    "city": "Кам`янське",
+    "addresses": [
+      "м. Кам`янське, Ринкова вул, 4"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-18T10:58:33Z",
+    "price_history": [
+      {
+        "price": 1630,
+        "at": "2026-12-18T10:58:33Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-18T10:58:33Z"
   }
 }
