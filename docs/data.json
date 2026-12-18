@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T10:58:52Z",
+  "updated_at": "2026-12-18T16:41:52Z",
   "stats": {
-    "total": 258,
-    "avg_price": 4301,
+    "total": 256,
+    "avg_price": 4328,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -964,34 +964,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Asus vw223b",
-      "url": "https://tehnoskarb.ua/montor-asus-vw223b/m5176386",
-      "price_min": 560,
-      "price_max": 560,
-      "city": "Тернопіль",
-      "addresses": [
-        "м. Тернопіль, Шевченка Тараса б-р, 14"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 660,
-          "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 625,
-          "at": "2026-11-24T18:43:03Z"
-        },
-        {
-          "price": 560,
-          "at": "2026-12-11T04:13:07Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Lg electronics e1942c",
       "url": "https://tehnoskarb.ua/montor-lg-electronics-e1942c/m5196453",
       "price_min": 580,
@@ -1746,6 +1718,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Dell p2217",
+      "url": "https://tehnoskarb.ua/montor-dell-p2217/m5098257",
+      "price_min": 970,
+      "price_max": 970,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Гришка Михайла вул, 6а"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-18T16:41:37Z",
+      "price_history": [
+        {
+          "price": 970,
+          "at": "2026-12-18T16:41:37Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung ls24hubcbq",
       "url": "https://tehnoskarb.ua/montor-samsung-ls24hubcbq/m5195341",
       "price_min": 990,
@@ -1905,26 +1897,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Lg w2443t",
-      "url": "https://tehnoskarb.ua/montor-lg-w2443t/m5208177",
-      "price_min": 1020,
-      "price_max": 1020,
-      "city": "Полтава",
-      "addresses": [
-        "м. Полтава, Європейська вул, 22"
-      ],
-      "offers": 1,
-      "first_seen": "2026-12-15T05:31:04Z",
-      "price_history": [
-        {
-          "price": 1020,
-          "at": "2026-12-15T05:31:04Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Benq g2220hd",
       "url": "https://tehnoskarb.ua/montor-benq-g2220hd/m5060645",
       "price_min": 1060,
@@ -1980,26 +1952,6 @@
           "price": 1500,
           "at": "2026-11-26T14:13:53Z"
         },
-        {
-          "price": 1130,
-          "at": "2026-12-14T08:09:32Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Fujitsu b22t",
-      "url": "https://tehnoskarb.ua/montor-fujitsu-b22t/m5207977",
-      "price_min": 1130,
-      "price_max": 1130,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Миру просп, 2/3"
-      ],
-      "offers": 1,
-      "first_seen": "2026-12-14T08:09:32Z",
-      "price_history": [
         {
           "price": 1130,
           "at": "2026-12-14T08:09:32Z"
@@ -6031,44 +5983,6 @@
   ],
   "events": [
     {
-      "type": "new",
-      "name": "Монітор Samsung ls22cmykfna/en",
-      "url": "https://tehnoskarb.ua/montor-samsung-ls22cmykfna-en/m5207333",
-      "price": 540,
-      "city": "Запоріжжя",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Benq ew2780u-t",
-      "url": "https://tehnoskarb.ua/montor-benq-ew2780u-t/m5197207",
-      "price_old": 11550,
-      "price_new": 10500,
-      "city": "Івано-Франківськ",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
-      "type": "new",
-      "name": "Монітор Asus tuf gaming vg32aql1a",
-      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg32aql1a/m5196926",
-      "price": 11010,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Asus mb16ace",
-      "url": "https://tehnoskarb.ua/montor-asus-mb16ace/m5195905",
-      "price_old": 7170,
-      "price_new": 6600,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
       "type": "drop",
       "name": "Монітор Aoc 24g2spae/bk",
       "url": "https://tehnoskarb.ua/montor-aoc-24g2spae-bk/m5195795",
@@ -7905,6 +7819,42 @@
       "city": "Петропавлівська Борщагівка",
       "category": "Монітори",
       "at": "2026-12-18T10:58:33Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Asus vw223b",
+      "url": "https://tehnoskarb.ua/montor-asus-vw223b/m5176386",
+      "price": 560,
+      "city": "Тернопіль",
+      "category": "Монітори",
+      "at": "2026-12-18T16:41:37Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Fujitsu b22t",
+      "url": "https://tehnoskarb.ua/montor-fujitsu-b22t/m5207977",
+      "price": 1130,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-18T16:41:37Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Lg w2443t",
+      "url": "https://tehnoskarb.ua/montor-lg-w2443t/m5208177",
+      "price": 1020,
+      "city": "Полтава",
+      "category": "Монітори",
+      "at": "2026-12-18T16:41:37Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Dell p2217",
+      "url": "https://tehnoskarb.ua/montor-dell-p2217/m5098257",
+      "price": 970,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-18T16:41:37Z"
     }
   ],
   "config": {

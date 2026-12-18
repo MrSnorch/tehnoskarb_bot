@@ -908,35 +908,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-asus-vw223b/m5176386": {
-    "name": "Монітор Asus vw223b",
-    "price_min": 560,
-    "price_max": 560,
-    "city": "Тернопіль",
-    "addresses": [
-      "м. Тернопіль, Шевченка Тараса б-р, 14"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 660,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 625,
-        "at": "2026-11-24T18:43:03Z"
-      },
-      {
-        "price": 560,
-        "at": "2026-12-11T04:13:07Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-samsung-ls20b3u/m5171325": {
     "name": "Монітор Samsung ls20b3u",
     "price_min": 390,
@@ -5578,27 +5549,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-13T18:16:10Z"
   },
-  "https://tehnoskarb.ua/montor-fujitsu-b22t/m5207977": {
-    "name": "Монітор Fujitsu b22t",
-    "price_min": 1130,
-    "price_max": 1130,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Миру просп, 2/3"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-14T08:09:32Z",
-    "price_history": [
-      {
-        "price": 1130,
-        "at": "2026-12-14T08:09:32Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-14T08:09:32Z"
-  },
   "https://tehnoskarb.ua/montor-samsung-c27r500fhi/m5200371": {
     "name": "Монітор Samsung c27r500fhi",
     "price_min": 3700,
@@ -5714,27 +5664,6 @@
     "price_history": [
       {
         "price": 400,
-        "at": "2026-12-15T05:31:04Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-15T05:31:04Z"
-  },
-  "https://tehnoskarb.ua/montor-lg-w2443t/m5208177": {
-    "name": "Монітор Lg w2443t",
-    "price_min": 1020,
-    "price_max": 1020,
-    "city": "Полтава",
-    "addresses": [
-      "м. Полтава, Європейська вул, 22"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-15T05:31:04Z",
-    "price_history": [
-      {
-        "price": 1020,
         "at": "2026-12-15T05:31:04Z"
       }
     ],
@@ -6227,5 +6156,26 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-18T10:58:33Z"
+  },
+  "https://tehnoskarb.ua/montor-dell-p2217/m5098257": {
+    "name": "Монітор Dell p2217",
+    "price_min": 970,
+    "price_max": 970,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Гришка Михайла вул, 6а"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-18T16:41:37Z",
+    "price_history": [
+      {
+        "price": 970,
+        "at": "2026-12-18T16:41:37Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-18T16:41:37Z"
   }
 }
