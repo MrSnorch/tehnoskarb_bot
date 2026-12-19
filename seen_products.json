@@ -3695,7 +3695,7 @@
     "addresses": [
       "м. Київ, Миру просп, 2/3"
     ],
-    "offers_count": 7,
+    "offers_count": 9,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-26T14:13:53Z",
@@ -4293,27 +4293,6 @@
     "price_history": [
       {
         "price": 720,
-        "at": "2026-12-03T19:50:33Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-03T19:50:33Z"
-  },
-  "https://tehnoskarb.ua/montor-eizo-flexscan-ev2216w/m5206050": {
-    "name": "Монітор Eizo flexscan ev2216w",
-    "price_min": 1210,
-    "price_max": 1210,
-    "city": "Харків",
-    "addresses": [
-      "м. Харків, Героїв Харкова просп, 220"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-03T19:50:33Z",
-    "price_history": [
-      {
-        "price": 1210,
         "at": "2026-12-03T19:50:33Z"
       }
     ],
@@ -6316,5 +6295,26 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-19T20:04:44Z"
+  },
+  "https://tehnoskarb.ua/montor-msi-mag-274qrfw/m5161497": {
+    "name": "Монітор Msi mag 274qrfw",
+    "price_min": 8420,
+    "price_max": 8420,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Бажана Миколи просп, 3В"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-19T23:18:31Z",
+    "price_history": [
+      {
+        "price": 8420,
+        "at": "2026-12-19T23:18:31Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-19T23:18:31Z"
   }
 }
