@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T00:16:37Z",
+  "updated_at": "2026-12-19T05:37:14Z",
   "stats": {
-    "total": 258,
-    "avg_price": 4277,
+    "total": 259,
+    "avg_price": 4263,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -1416,6 +1416,36 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Dell p2210f",
+      "url": "https://tehnoskarb.ua/montor-dell-p2210f/m5149491",
+      "price_min": 850,
+      "price_max": 1010,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Чоколовський б-р, 21",
+        "м. Київ, Вишгородська вул, 56/2",
+        "м. Київ, Берестейський просп, 104"
+      ],
+      "offers": 2,
+      "first_seen": "2026-11-07T22:12:28Z",
+      "price_history": [
+        {
+          "price": 850,
+          "at": "2026-11-07T22:12:28Z"
+        },
+        {
+          "price": 1010,
+          "at": "2026-12-11T21:15:15Z"
+        },
+        {
+          "price": 850,
+          "at": "2026-12-19T05:36:59Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Lg 22mp58a-p",
       "url": "https://tehnoskarb.ua/montor-lg-22mp58a-p/m5055527",
       "price_min": 850,
@@ -1887,32 +1917,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Dell p2210f",
-      "url": "https://tehnoskarb.ua/montor-dell-p2210f/m5149491",
-      "price_min": 1010,
-      "price_max": 1010,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Чоколовський б-р, 21",
-        "м. Київ, Вишгородська вул, 56/2",
-        "м. Київ, Берестейський просп, 104"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 850,
-          "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 1010,
-          "at": "2026-12-11T21:15:15Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Samsung sm t220 ls22twhsuv",
       "url": "https://tehnoskarb.ua/montor-samsung-sm-t220-ls22twhsuv/m5202945",
       "price_min": 1020,
@@ -1927,6 +1931,26 @@
         {
           "price": 1020,
           "at": "2026-11-16T18:05:19Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Samsung t22a300",
+      "url": "https://tehnoskarb.ua/montor-samsung-t22a300/m5208935",
+      "price_min": 1020,
+      "price_max": 1020,
+      "city": "Сокаль",
+      "addresses": [
+        "м. Сокаль, Шептицького Андрея вул, 61"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-19T05:36:59Z",
+      "price_history": [
+        {
+          "price": 1020,
+          "at": "2026-12-19T05:36:59Z"
         }
       ],
       "category": "Монітори",
@@ -1981,7 +2005,7 @@
       "addresses": [
         "м. Київ, Миру просп, 2/3"
       ],
-      "offers": 6,
+      "offers": 7,
       "first_seen": "2026-11-26T14:13:53Z",
       "price_history": [
         {
@@ -1991,6 +2015,34 @@
         {
           "price": 1130,
           "at": "2026-12-14T08:09:32Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Lg 22mp58d-p",
+      "url": "https://tehnoskarb.ua/montor-lg-22mp58d-p/m5017884",
+      "price_min": 1160,
+      "price_max": 1560,
+      "city": "Петропавлівська Борщагівка",
+      "addresses": [
+        "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
+      ],
+      "offers": 7,
+      "first_seen": "2026-11-20T23:16:19Z",
+      "price_history": [
+        {
+          "price": 1560,
+          "at": "2026-11-20T23:16:19Z"
+        },
+        {
+          "price": 1400,
+          "at": "2026-11-24T18:43:03Z"
+        },
+        {
+          "price": 1160,
+          "at": "2026-12-19T05:36:59Z"
         }
       ],
       "category": "Монітори",
@@ -2208,30 +2260,6 @@
         {
           "price": 1560,
           "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 1400,
-          "at": "2026-11-24T18:43:03Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Lg 22mp58d-p",
-      "url": "https://tehnoskarb.ua/montor-lg-22mp58d-p/m5017884",
-      "price_min": 1400,
-      "price_max": 1560,
-      "city": "Петропавлівська Борщагівка",
-      "addresses": [
-        "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
-      ],
-      "offers": 4,
-      "first_seen": "2026-11-20T23:16:19Z",
-      "price_history": [
-        {
-          "price": 1560,
-          "at": "2026-11-20T23:16:19Z"
         },
         {
           "price": 1400,
@@ -4274,7 +4302,7 @@
         "м. Київ, Берестейський просп, 104",
         "м. Київ, Чоколовський б-р, 21"
       ],
-      "offers": 3,
+      "offers": 4,
       "first_seen": "2026-10-22T19:49:07Z",
       "price_history": [
         {
@@ -6002,34 +6030,6 @@
     }
   ],
   "events": [
-    {
-      "type": "new",
-      "name": "Монітор Asus tuf gaming vg27aq1a",
-      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aq1a/m5050111",
-      "price": 6320,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
-      "type": "rise",
-      "name": "Монітор Aoc c24g1",
-      "url": "https://tehnoskarb.ua/montor-aoc-c24g1/m5045364",
-      "price_old": 4050,
-      "price_new": 4200,
-      "city": "Володимир",
-      "category": "Монітори",
-      "at": "2026-12-09T22:17:19Z"
-    },
-    {
-      "type": "sold",
-      "name": "Монітор Asus rog strix xg27acmeg",
-      "url": "https://tehnoskarb.ua/montor-asus-rog-strix-xg27acmeg/m5201684",
-      "price": 9500,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-10T10:40:12Z"
-    },
     {
       "type": "sold",
       "name": "Монітор Aoc q27g2s",
@@ -7866,6 +7866,35 @@
       "city": "Крюківщина",
       "category": "Монітори",
       "at": "2026-12-19T00:16:14Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Samsung t22a300",
+      "url": "https://tehnoskarb.ua/montor-samsung-t22a300/m5208935",
+      "price": 1020,
+      "city": "Сокаль",
+      "category": "Монітори",
+      "at": "2026-12-19T05:36:59Z"
+    },
+    {
+      "type": "drop",
+      "name": "Монітор Dell p2210f",
+      "url": "https://tehnoskarb.ua/montor-dell-p2210f/m5149491",
+      "price_old": 1010,
+      "price_new": 850,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-19T05:36:59Z"
+    },
+    {
+      "type": "drop",
+      "name": "Монітор Lg 22mp58d-p",
+      "url": "https://tehnoskarb.ua/montor-lg-22mp58d-p/m5017884",
+      "price_old": 1400,
+      "price_new": 1160,
+      "city": "Петропавлівська Борщагівка",
+      "category": "Монітори",
+      "at": "2026-12-19T05:36:59Z"
     }
   ],
   "config": {

@@ -72,7 +72,7 @@
       "м. Київ, Берестейський просп, 104",
       "м. Київ, Чоколовський б-р, 21"
     ],
-    "offers_count": 3,
+    "offers_count": 4,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-10-22T19:49:07Z",
@@ -1124,7 +1124,7 @@
   },
   "https://tehnoskarb.ua/montor-dell-p2210f/m5149491": {
     "name": "Монітор Dell p2210f",
-    "price_min": 1010,
+    "price_min": 850,
     "price_max": 1010,
     "city": "Київ",
     "addresses": [
@@ -1132,7 +1132,7 @@
       "м. Київ, Вишгородська вул, 56/2",
       "м. Київ, Берестейський просп, 104"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1144,6 +1144,10 @@
       {
         "price": 1010,
         "at": "2026-12-11T21:15:15Z"
+      },
+      {
+        "price": 850,
+        "at": "2026-12-19T05:36:59Z"
       }
     ],
     "details_failures": 0,
@@ -3208,13 +3212,13 @@
   },
   "https://tehnoskarb.ua/montor-lg-22mp58d-p/m5017884": {
     "name": "Монітор Lg 22mp58d-p",
-    "price_min": 1400,
+    "price_min": 1160,
     "price_max": 1560,
     "city": "Петропавлівська Борщагівка",
     "addresses": [
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
     ],
-    "offers_count": 4,
+    "offers_count": 7,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-20T23:16:19Z",
@@ -3226,6 +3230,10 @@
       {
         "price": 1400,
         "at": "2026-11-24T18:43:03Z"
+      },
+      {
+        "price": 1160,
+        "at": "2026-12-19T05:36:59Z"
       }
     ],
     "details_failures": 0,
@@ -3704,7 +3712,7 @@
     "addresses": [
       "м. Київ, Миру просп, 2/3"
     ],
-    "offers_count": 6,
+    "offers_count": 7,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-26T14:13:53Z",
@@ -6199,5 +6207,26 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-19T00:16:14Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-t22a300/m5208935": {
+    "name": "Монітор Samsung t22a300",
+    "price_min": 1020,
+    "price_max": 1020,
+    "city": "Сокаль",
+    "addresses": [
+      "м. Сокаль, Шептицького Андрея вул, 61"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-19T05:36:59Z",
+    "price_history": [
+      {
+        "price": 1020,
+        "at": "2026-12-19T05:36:59Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-19T05:36:59Z"
   }
 }
