@@ -597,12 +597,12 @@
   "https://tehnoskarb.ua/montor-asus-proart-pa27jcv/m5188307": {
     "name": "Монітор Asus proart pa27jcv",
     "price_min": 18000,
-    "price_max": 21000,
+    "price_max": 18000,
     "city": "Луцьк",
     "addresses": [
       "м. Луцьк, Лесі Українки вул, 24"
     ],
-    "offers_count": 2,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1423,14 +1423,14 @@
   },
   "https://tehnoskarb.ua/montor-samsung-s22d300/m5132194": {
     "name": "Монітор Samsung s22d300",
-    "price_min": 1000,
+    "price_min": 1700,
     "price_max": 1700,
     "city": "Київ",
     "addresses": [
       "м. Київ, Лятошинського Композитора вул, 14",
       "м. Київ, Воскресенський просп, 34/2"
     ],
-    "offers_count": 2,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1446,6 +1446,10 @@
       {
         "price": 1000,
         "at": "2026-12-04T19:21:23Z"
+      },
+      {
+        "price": 1700,
+        "at": "2026-12-19T16:42:11Z"
       }
     ],
     "details_failures": 0,
@@ -6245,5 +6249,47 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-19T11:39:29Z"
+  },
+  "https://tehnoskarb.ua/montor-fujitsu-b22t/m5207977": {
+    "name": "Монітор Fujitsu b22t",
+    "price_min": 1130,
+    "price_max": 1130,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Миру просп, 2/3"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-19T16:42:11Z",
+    "price_history": [
+      {
+        "price": 1130,
+        "at": "2026-12-19T16:42:11Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-19T16:42:11Z"
+  },
+  "https://tehnoskarb.ua/montor-qube-b24f75-ips/m5159122": {
+    "name": "Монітор Qube b24f75 ips",
+    "price_min": 2140,
+    "price_max": 2140,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Драгоманова Михайла вул, 27"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-19T16:42:11Z",
+    "price_history": [
+      {
+        "price": 2140,
+        "at": "2026-12-19T16:42:11Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-19T16:42:11Z"
   }
 }

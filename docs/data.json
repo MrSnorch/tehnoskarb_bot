@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T11:39:54Z",
+  "updated_at": "2026-12-19T16:42:29Z",
   "stats": {
-    "total": 260,
-    "avg_price": 4270,
+    "total": 262,
+    "avg_price": 4253,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -1848,35 +1848,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Samsung s22d300",
-      "url": "https://tehnoskarb.ua/montor-samsung-s22d300/m5132194",
-      "price_min": 1000,
-      "price_max": 1700,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Лятошинського Композитора вул, 14",
-        "м. Київ, Воскресенський просп, 34/2"
-      ],
-      "offers": 2,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 1000,
-          "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 501,
-          "at": "2026-12-03T19:50:33Z"
-        },
-        {
-          "price": 1000,
-          "at": "2026-12-04T19:21:23Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Lenovo l2250pwd",
       "url": "https://tehnoskarb.ua/montor-lenovo-l2250pwd/m5181236",
       "price_min": 1000,
@@ -1995,6 +1966,26 @@
         {
           "price": 1130,
           "at": "2026-12-14T08:09:32Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Fujitsu b22t",
+      "url": "https://tehnoskarb.ua/montor-fujitsu-b22t/m5207977",
+      "price_min": 1130,
+      "price_max": 1130,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Миру просп, 2/3"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-19T16:42:11Z",
+      "price_history": [
+        {
+          "price": 1130,
+          "at": "2026-12-19T16:42:11Z"
         }
       ],
       "category": "Монітори",
@@ -2491,6 +2482,39 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Samsung s22d300",
+      "url": "https://tehnoskarb.ua/montor-samsung-s22d300/m5132194",
+      "price_min": 1700,
+      "price_max": 1700,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Лятошинського Композитора вул, 14",
+        "м. Київ, Воскресенський просп, 34/2"
+      ],
+      "offers": 1,
+      "first_seen": "2026-11-07T22:12:28Z",
+      "price_history": [
+        {
+          "price": 1000,
+          "at": "2026-11-07T22:12:28Z"
+        },
+        {
+          "price": 501,
+          "at": "2026-12-03T19:50:33Z"
+        },
+        {
+          "price": 1000,
+          "at": "2026-12-04T19:21:23Z"
+        },
+        {
+          "price": 1700,
+          "at": "2026-12-19T16:42:11Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung s23e650d",
       "url": "https://tehnoskarb.ua/montor-samsung-s23e650d/m5200776",
       "price_min": 1700,
@@ -2863,6 +2887,26 @@
         {
           "price": 2120,
           "at": "2026-11-04T22:03:35Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Qube b24f75 ips",
+      "url": "https://tehnoskarb.ua/montor-qube-b24f75-ips/m5159122",
+      "price_min": 2140,
+      "price_max": 2140,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Драгоманова Михайла вул, 27"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-19T16:42:11Z",
+      "price_history": [
+        {
+          "price": 2140,
+          "at": "2026-12-19T16:42:11Z"
         }
       ],
       "category": "Монітори",
@@ -5815,12 +5859,12 @@
       "name": "Монітор Asus proart pa27jcv",
       "url": "https://tehnoskarb.ua/montor-asus-proart-pa27jcv/m5188307",
       "price_min": 18000,
-      "price_max": 21000,
+      "price_max": 18000,
       "city": "Луцьк",
       "addresses": [
         "м. Луцьк, Лесі Українки вул, 24"
       ],
-      "offers": 2,
+      "offers": 1,
       "first_seen": "2026-11-07T22:12:28Z",
       "price_history": [
         {
@@ -6046,36 +6090,6 @@
     }
   ],
   "events": [
-    {
-      "type": "drop",
-      "name": "Монітор Asus touch vt169he",
-      "url": "https://tehnoskarb.ua/montor-asus-touch-vt169he/m5180108",
-      "price_old": 6240,
-      "price_new": 5620,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-10T10:40:12Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Samsung syncmaster t220hd",
-      "url": "https://tehnoskarb.ua/montor-samsung-syncmaster-t220hd/m5178542",
-      "price_old": 1030,
-      "price_new": 930,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-12-10T10:40:12Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Asus vw193d",
-      "url": "https://tehnoskarb.ua/montor-asus-vw193d/m5176555",
-      "price_old": 380,
-      "price_new": 300,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-10T10:40:12Z"
-    },
     {
       "type": "drop",
       "name": "Монітор Samsung ls20b3u",
@@ -7907,6 +7921,34 @@
       "city": "Київ",
       "category": "Монітори",
       "at": "2026-12-19T11:39:29Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Fujitsu b22t",
+      "url": "https://tehnoskarb.ua/montor-fujitsu-b22t/m5207977",
+      "price": 1130,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-19T16:42:11Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Qube b24f75 ips",
+      "url": "https://tehnoskarb.ua/montor-qube-b24f75-ips/m5159122",
+      "price": 2140,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-19T16:42:11Z"
+    },
+    {
+      "type": "rise",
+      "name": "Монітор Samsung s22d300",
+      "url": "https://tehnoskarb.ua/montor-samsung-s22d300/m5132194",
+      "price_old": 1000,
+      "price_new": 1700,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-19T16:42:11Z"
     }
   ],
   "config": {
