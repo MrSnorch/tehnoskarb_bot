@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T19:28:49Z",
+  "updated_at": "2026-12-20T22:43:53Z",
   "stats": {
     "total": 262,
-    "avg_price": 4267,
+    "avg_price": 4265,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -3553,6 +3553,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Samsung s24d360gai",
+      "url": "https://tehnoskarb.ua/montor-samsung-s24d360gai/m5124115",
+      "price_min": 2760,
+      "price_max": 2760,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Руденка Миколи б-р, 13"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-20T22:43:40Z",
+      "price_history": [
+        {
+          "price": 2760,
+          "at": "2026-12-20T22:43:40Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Aoc 24g42e",
       "url": "https://tehnoskarb.ua/montor-aoc-24g42e/m5208853",
       "price_min": 2800,
@@ -3993,26 +4013,6 @@
         {
           "price": 3400,
           "at": "2026-12-05T10:30:59Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Asus tuf gaming vg249q + кріплення",
-      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg249q-+-krplennja/m5194709",
-      "price_min": 3410,
-      "price_max": 3410,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Порика Василя просп, 13"
-      ],
-      "offers": 1,
-      "first_seen": "2026-12-19T20:04:44Z",
-      "price_history": [
-        {
-          "price": 3410,
-          "at": "2026-12-19T20:04:44Z"
         }
       ],
       "category": "Монітори",
@@ -6086,26 +6086,6 @@
   ],
   "events": [
     {
-      "type": "drop",
-      "name": "Монітор Asus vy249hf-w",
-      "url": "https://tehnoskarb.ua/montor-asus-vy249hf-w/m5194053",
-      "price_old": 3490,
-      "price_new": 3140,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-12-11T04:13:07Z"
-    },
-    {
-      "type": "rise",
-      "name": "Монітор Aoc m2470swh",
-      "url": "https://tehnoskarb.ua/montor-aoc-m2470swh/m5192527",
-      "price_old": 2080,
-      "price_new": 2180,
-      "city": "Харків",
-      "category": "Монітори",
-      "at": "2026-12-11T04:13:07Z"
-    },
-    {
       "type": "new",
       "name": "Монітор Lg 22mp65d",
       "url": "https://tehnoskarb.ua/montor-lg-22mp65d/m5183724",
@@ -7937,6 +7917,24 @@
       "city": "Петропавлівська Борщагівка",
       "category": "Монітори",
       "at": "2026-12-20T19:28:35Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Asus tuf gaming vg249q + кріплення",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg249q-+-krplennja/m5194709",
+      "price": 3410,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-20T22:43:40Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Samsung s24d360gai",
+      "url": "https://tehnoskarb.ua/montor-samsung-s24d360gai/m5124115",
+      "price": 2760,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-20T22:43:40Z"
     }
   ],
   "config": {
