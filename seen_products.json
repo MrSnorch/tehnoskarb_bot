@@ -1427,14 +1427,14 @@
   },
   "https://tehnoskarb.ua/montor-samsung-s22d300/m5132194": {
     "name": "Монітор Samsung s22d300",
-    "price_min": 1700,
+    "price_min": 1000,
     "price_max": 1700,
     "city": "Київ",
     "addresses": [
       "м. Київ, Лятошинського Композитора вул, 14",
       "м. Київ, Воскресенський просп, 34/2"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1454,6 +1454,10 @@
       {
         "price": 1700,
         "at": "2026-12-19T16:42:11Z"
+      },
+      {
+        "price": 1000,
+        "at": "2026-12-20T08:37:32Z"
       }
     ],
     "details_failures": 0,
@@ -2133,14 +2137,14 @@
   },
   "https://tehnoskarb.ua/montor-acer-v193hq/m5019742": {
     "name": "Монітор Acer v193hq",
-    "price_min": 360,
+    "price_min": 490,
     "price_max": 490,
     "city": "Петропавлівська Борщагівка",
     "addresses": [
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14",
       "м. Запоріжжя, Ентузіастів вул, 3"
     ],
-    "offers_count": 2,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -2164,6 +2168,10 @@
       {
         "price": 360,
         "at": "2026-12-11T04:13:07Z"
+      },
+      {
+        "price": 490,
+        "at": "2026-12-20T08:37:32Z"
       }
     ],
     "details_failures": 0,
@@ -4299,27 +4307,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-03T19:50:33Z"
   },
-  "https://tehnoskarb.ua/montor-proview-ai2237w/m5205994": {
-    "name": "Монітор Proview ai2237w",
-    "price_min": 520,
-    "price_max": 520,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Порика Василя просп, 13"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-03T19:50:33Z",
-    "price_history": [
-      {
-        "price": 520,
-        "at": "2026-12-03T19:50:33Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-03T19:50:33Z"
-  },
   "https://tehnoskarb.ua/montor-dell-p2317hf/m5169258": {
     "name": "Монітор Dell p2317hf",
     "price_min": 1650,
@@ -5918,27 +5905,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-17T15:58:00Z"
   },
-  "https://tehnoskarb.ua/montor-benq-xl2411-b/m5207785": {
-    "name": "Монітор Benq xl2411-b",
-    "price_min": 2500,
-    "price_max": 2500,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Братства Тарасівців вул, 2А"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-17T15:58:00Z",
-    "price_history": [
-      {
-        "price": 2500,
-        "at": "2026-12-17T15:58:00Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-17T15:58:00Z"
-  },
   "https://tehnoskarb.ua/montor-hp-envy-27-display/m5208689": {
     "name": "Монітор Hp envy 27 display",
     "price_min": 3800,
@@ -6316,5 +6282,26 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-19T23:18:31Z"
+  },
+  "https://tehnoskarb.ua/montor-aoc-24g4zre/m5208972": {
+    "name": "Монітор Aoc 24g4zre",
+    "price_min": 4000,
+    "price_max": 4000,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Будівельників вул, 36"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-20T08:37:32Z",
+    "price_history": [
+      {
+        "price": 4000,
+        "at": "2026-12-20T08:37:32Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-20T08:37:32Z"
   }
 }
