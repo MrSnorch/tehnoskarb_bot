@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T01:53:32Z",
+  "updated_at": "2026-12-21T08:34:08Z",
   "stats": {
-    "total": 262,
-    "avg_price": 4265,
+    "total": 263,
+    "avg_price": 4255,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -27,6 +27,7 @@
       "Кам`янське",
       "Київ",
       "Кривий Ріг",
+      "Кропивницький",
       "Крюківщина",
       "Луцьк",
       "Львів",
@@ -3923,6 +3924,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Samsung u28d590d",
+      "url": "https://tehnoskarb.ua/montor-samsung-u28d590d/m5209223",
+      "price_min": 3200,
+      "price_max": 3200,
+      "city": "Кропивницький",
+      "addresses": [
+        "м. Кропивницький, В. Перспективна вул, 18/14"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-21T08:33:54Z",
+      "price_history": [
+        {
+          "price": 3200,
+          "at": "2026-12-21T08:33:54Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Lg ultrawide 25um58",
       "url": "https://tehnoskarb.ua/montor-lg-ultrawide-25um58/m5140685",
       "price_min": 3340,
@@ -5125,6 +5146,30 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Msi mag 274qrfw",
+      "url": "https://tehnoskarb.ua/montor-msi-mag-274qrfw/m5161497",
+      "price_min": 7010,
+      "price_max": 8420,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Бажана Миколи просп, 3В"
+      ],
+      "offers": 2,
+      "first_seen": "2026-12-19T23:18:31Z",
+      "price_history": [
+        {
+          "price": 8420,
+          "at": "2026-12-19T23:18:31Z"
+        },
+        {
+          "price": 7010,
+          "at": "2026-12-21T08:33:54Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung odyssey g5 ls32cg550",
       "url": "https://tehnoskarb.ua/montor-samsung-odyssey-g5-ls32cg550/m5157125",
       "price_min": 8400,
@@ -5147,26 +5192,6 @@
         {
           "price": 8400,
           "at": "2026-12-08T22:00:59Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Msi mag 274qrfw",
-      "url": "https://tehnoskarb.ua/montor-msi-mag-274qrfw/m5161497",
-      "price_min": 8420,
-      "price_max": 8420,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Бажана Миколи просп, 3В"
-      ],
-      "offers": 1,
-      "first_seen": "2026-12-19T23:18:31Z",
-      "price_history": [
-        {
-          "price": 8420,
-          "at": "2026-12-19T23:18:31Z"
         }
       ],
       "category": "Монітори",
@@ -6085,25 +6110,6 @@
     }
   ],
   "events": [
-    {
-      "type": "new",
-      "name": "Монітор Lg 22mp65d",
-      "url": "https://tehnoskarb.ua/montor-lg-22mp65d/m5183724",
-      "price": 1600,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-11T04:13:07Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Asus tuf gaming vg27aqml5a",
-      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aqml5a/m5183357",
-      "price_old": 10800,
-      "price_new": 9720,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-11T04:13:07Z"
-    },
     {
       "type": "new",
       "name": "Монітор Aoc 24g2u5",
@@ -7935,6 +7941,25 @@
       "city": "Київ",
       "category": "Монітори",
       "at": "2026-12-20T22:43:40Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Samsung u28d590d",
+      "url": "https://tehnoskarb.ua/montor-samsung-u28d590d/m5209223",
+      "price": 3200,
+      "city": "Кропивницький",
+      "category": "Монітори",
+      "at": "2026-12-21T08:33:54Z"
+    },
+    {
+      "type": "drop",
+      "name": "Монітор Msi mag 274qrfw",
+      "url": "https://tehnoskarb.ua/montor-msi-mag-274qrfw/m5161497",
+      "price_old": 8420,
+      "price_new": 7010,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-21T08:33:54Z"
     }
   ],
   "config": {
