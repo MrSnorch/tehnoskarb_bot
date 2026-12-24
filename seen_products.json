@@ -2856,7 +2856,7 @@
     "addresses": [
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
     ],
-    "offers_count": 8,
+    "offers_count": 10,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-20T23:16:19Z",
@@ -3287,7 +3287,7 @@
     "addresses": [
       "м. Київ, Миру просп, 2/3"
     ],
-    "offers_count": 9,
+    "offers_count": 11,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-26T14:13:53Z",
@@ -4020,31 +4020,6 @@
       {
         "price": 15290,
         "at": "2026-12-05T10:30:59Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-05T10:30:59Z"
-  },
-  "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aqml5a/m5183357": {
-    "name": "Монітор Asus tuf gaming vg27aqml5a",
-    "price_min": 9720,
-    "price_max": 9720,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Щербаківського Данила вул, 45"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-05T10:30:59Z",
-    "price_history": [
-      {
-        "price": 10800,
-        "at": "2026-12-05T10:30:59Z"
-      },
-      {
-        "price": 9720,
-        "at": "2026-12-11T04:13:07Z"
       }
     ],
     "details_failures": 0,
@@ -4833,12 +4808,12 @@
   "https://tehnoskarb.ua/montor-samsung-ls24r350fhixci/m5138339": {
     "name": "Монітор Samsung ls24r350fhixci",
     "price_min": 2580,
-    "price_max": 2580,
+    "price_max": 3100,
     "city": "Київ",
     "addresses": [
       "м. Київ, Миру просп, 2/3"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-12-14T08:09:32Z",
@@ -5937,5 +5912,89 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-24T01:42:58Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-l1952hr-bf/m5209847": {
+    "name": "Монітор Lg l1952hr-bf",
+    "price_min": 250,
+    "price_max": 250,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Юри Гната вул, 11"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-24T08:27:42Z",
+    "price_history": [
+      {
+        "price": 250,
+        "at": "2026-12-24T08:27:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-24T08:27:42Z"
+  },
+  "https://tehnoskarb.ua/montor-aoc-24g42e/m5208853": {
+    "name": "Монітор Aoc 24g42e",
+    "price_min": 2800,
+    "price_max": 2800,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Княжий Затон вул, 2/30"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-24T08:27:42Z",
+    "price_history": [
+      {
+        "price": 2800,
+        "at": "2026-12-24T08:27:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-24T08:27:42Z"
+  },
+  "https://tehnoskarb.ua/montor-dell-p1424h/m5199046": {
+    "name": "Монітор Dell p1424h",
+    "price_min": 7000,
+    "price_max": 7000,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Чоколовський б-р, 21"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-24T08:27:42Z",
+    "price_history": [
+      {
+        "price": 7000,
+        "at": "2026-12-24T08:27:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-24T08:27:42Z"
+  },
+  "https://tehnoskarb.ua/montor-waveshare-13-3inch-hdmi-lcd-sensornijj/m5193714": {
+    "name": "Монітор Waveshare 13.3inch hdmi lcd сенсорний",
+    "price_min": 5800,
+    "price_max": 5800,
+    "city": "Полтава",
+    "addresses": [
+      "м. Полтава, Мазепи Івана вул, 26"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-24T08:27:42Z",
+    "price_history": [
+      {
+        "price": 5800,
+        "at": "2026-12-24T08:27:42Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-24T08:27:42Z"
   }
 }
