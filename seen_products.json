@@ -2220,12 +2220,12 @@
   "https://tehnoskarb.ua/montor-lg-ultrawide-25um58/m5140685": {
     "name": "Монітор Lg ultrawide 25um58",
     "price_min": 3340,
-    "price_max": 3340,
+    "price_max": 3710,
     "city": "Київ",
     "addresses": [
       "м. Київ, Старовокзальна вул, 18"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-15T08:15:33Z",
@@ -3399,12 +3399,12 @@
   "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg34vq3b/m5180109": {
     "name": "Монітор Asus tuf gaming vg34vq3b",
     "price_min": 11100,
-    "price_max": 11100,
+    "price_max": 12000,
     "city": "Ужгород",
     "addresses": [
       "м. Ужгород, Мукачівська вул, 2"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-29T21:25:13Z",
@@ -5833,31 +5833,10 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-24T15:52:22Z"
   },
-  "https://tehnoskarb.ua/montor-dell-u2412m/m5000090": {
-    "name": "Монітор Dell u2412m",
-    "price_min": 1510,
-    "price_max": 1510,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Малишка Андрія вул, 2-Д"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-24T15:52:22Z",
-    "price_history": [
-      {
-        "price": 1510,
-        "at": "2026-12-24T15:52:22Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-24T15:52:22Z"
-  },
   "https://tehnoskarb.ua/montor-dell-e1911c/m5209917": {
     "name": "Монітор Dell e1911c",
-    "price_min": 690,
-    "price_max": 690,
+    "price_min": 780,
+    "price_max": 780,
     "city": "Київ",
     "addresses": [
       "м. Київ, Щербаківського Данила вул, 45"
@@ -5870,6 +5849,10 @@
       {
         "price": 690,
         "at": "2026-12-24T21:07:02Z"
+      },
+      {
+        "price": 780,
+        "at": "2026-12-25T08:43:34Z"
       }
     ],
     "details_failures": 0,
@@ -5958,5 +5941,68 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-24T21:07:02Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-rog-strix-xg32wcs/m5206601": {
+    "name": "Монітор Asus rog strix xg32wcs",
+    "price_min": 14000,
+    "price_max": 14000,
+    "city": "Ужгород",
+    "addresses": [
+      "м. Ужгород, Фединця Олександра вул, 17"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-25T08:43:34Z",
+    "price_history": [
+      {
+        "price": 14000,
+        "at": "2026-12-25T08:43:34Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-25T08:43:34Z"
+  },
+  "https://tehnoskarb.ua/montor-msi-mag-27c6x/m5199249": {
+    "name": "Монітор Msi mag 27c6x",
+    "price_min": 5900,
+    "price_max": 5900,
+    "city": "Одеса",
+    "addresses": [
+      "м. Одеса, Корольова Академіка вул, 80"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-25T08:43:34Z",
+    "price_history": [
+      {
+        "price": 5900,
+        "at": "2026-12-25T08:43:34Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-25T08:43:34Z"
+  },
+  "https://tehnoskarb.ua/montor-lg-22mp65d/m5183724": {
+    "name": "Монітор Lg 22mp65d",
+    "price_min": 1600,
+    "price_max": 1600,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Малишка Андрія вул, 2-Д"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-25T08:43:34Z",
+    "price_history": [
+      {
+        "price": 1600,
+        "at": "2026-12-25T08:43:34Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-25T08:43:34Z"
   }
 }
