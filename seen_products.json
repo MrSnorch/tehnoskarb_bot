@@ -807,35 +807,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-fujitsu-l22t-2/m5169037": {
-    "name": "Монітор Fujitsu l22t-2",
-    "price_min": 380,
-    "price_max": 380,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Чоколовський б-р, 21"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 470,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 420,
-        "at": "2026-11-24T18:43:03Z"
-      },
-      {
-        "price": 380,
-        "at": "2026-12-11T04:13:07Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-samsung-syncmaster-931bf/m5167064": {
     "name": "Монітор Samsung syncmaster 931bf",
     "price_min": 315,
@@ -1666,14 +1637,14 @@
   "https://tehnoskarb.ua/montor-samsung-e1920/m5047217": {
     "name": "Монітор Samsung e1920",
     "price_min": 315,
-    "price_max": 740,
+    "price_max": 315,
     "city": "Київ",
     "addresses": [
       "м. Київ, Теліги Олени вул, 17",
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14",
       "м. Обухів, Київська вул, 109"
     ],
-    "offers_count": 2,
+    "offers_count": 1,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1768,13 +1739,13 @@
   },
   "https://tehnoskarb.ua/montor-lg-w2042t/m5026868": {
     "name": "Монітор Lg w2042t",
-    "price_min": 540,
+    "price_min": 410,
     "price_max": 540,
     "city": "Петропавлівська Борщагівка",
     "addresses": [
       "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -1790,6 +1761,10 @@
       {
         "price": 540,
         "at": "2026-12-24T21:07:02Z"
+      },
+      {
+        "price": 410,
+        "at": "2026-12-25T16:19:31Z"
       }
     ],
     "details_failures": 0,
@@ -4707,12 +4682,12 @@
   "https://tehnoskarb.ua/montor-xiaomi-monitor-a22i/m5201622": {
     "name": "Монітор Xiaomi monitor a22i",
     "price_min": 2320,
-    "price_max": 2320,
+    "price_max": 2400,
     "city": "Київ",
     "addresses": [
       "м. Київ, Теліги Олени вул, 17"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-12-15T05:31:04Z",
@@ -6004,5 +5979,68 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-25T08:43:34Z"
+  },
+  "https://tehnoskarb.ua/montor-hp-prodisplay-p201/m5197068": {
+    "name": "Монітор Hp prodisplay p201",
+    "price_min": 690,
+    "price_max": 690,
+    "city": "Петропавлівська Борщагівка",
+    "addresses": [
+      "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-25T16:19:31Z",
+    "price_history": [
+      {
+        "price": 690,
+        "at": "2026-12-25T16:19:31Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-25T16:19:31Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-proart-pa27jcv/m5188307": {
+    "name": "Монітор Asus proart pa27jcv",
+    "price_min": 18000,
+    "price_max": 18000,
+    "city": "Ужгород",
+    "addresses": [
+      "м. Ужгород, Мукачівська вул, 2"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-25T16:19:31Z",
+    "price_history": [
+      {
+        "price": 18000,
+        "at": "2026-12-25T16:19:31Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-25T16:19:31Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aqml5a/m5183357": {
+    "name": "Монітор Asus tuf gaming vg27aqml5a",
+    "price_min": 9720,
+    "price_max": 9720,
+    "city": "Київ",
+    "addresses": [
+      "м. Київ, Щербаківського Данила вул, 45"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-25T16:19:31Z",
+    "price_history": [
+      {
+        "price": 9720,
+        "at": "2026-12-25T16:19:31Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-25T16:19:31Z"
   }
 }
