@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T08:19:48Z",
+  "updated_at": "2026-12-26T15:07:00Z",
   "stats": {
-    "total": 258,
-    "avg_price": 4455,
+    "total": 257,
+    "avg_price": 4471,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -1221,26 +1221,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Samsung p2050n",
-      "url": "https://tehnoskarb.ua/montor-samsung-p2050n/m4705688",
-      "price_min": 720,
-      "price_max": 720,
-      "city": "Кам`янське",
-      "addresses": [
-        "м. Кам`янське, Ринкова вул, 4"
-      ],
-      "offers": 1,
-      "first_seen": "2026-12-26T08:19:29Z",
-      "price_history": [
-        {
-          "price": 720,
-          "at": "2026-12-26T08:19:29Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Dell e1911c",
       "url": "https://tehnoskarb.ua/montor-dell-e1911c/m5209917",
       "price_min": 780,
@@ -2062,35 +2042,6 @@
       "category_emoji": "🖥"
     },
     {
-      "name": "Монітор Samsung s24e450bl",
-      "url": "https://tehnoskarb.ua/montor-samsung-s24e450bl/m5085465",
-      "price_min": 1320,
-      "price_max": 1760,
-      "city": "Київ",
-      "addresses": [
-        "м. Київ, Щербаківського Данила вул, 45",
-        "м. Київ, Юри Гната вул, 11"
-      ],
-      "offers": 3,
-      "first_seen": "2026-11-07T22:12:28Z",
-      "price_history": [
-        {
-          "price": 1320,
-          "at": "2026-11-07T22:12:28Z"
-        },
-        {
-          "price": 1760,
-          "at": "2026-12-13T18:16:10Z"
-        },
-        {
-          "price": 1320,
-          "at": "2026-12-15T05:31:04Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
       "name": "Монітор Asus vp228",
       "url": "https://tehnoskarb.ua/montor-asus-vp228/m5145192",
       "price_min": 1350,
@@ -2386,6 +2337,39 @@
         {
           "price": 1750,
           "at": "2026-12-19T00:16:14Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Samsung s24e450bl",
+      "url": "https://tehnoskarb.ua/montor-samsung-s24e450bl/m5085465",
+      "price_min": 1760,
+      "price_max": 1760,
+      "city": "Київ",
+      "addresses": [
+        "м. Київ, Щербаківського Данила вул, 45",
+        "м. Київ, Юри Гната вул, 11"
+      ],
+      "offers": 1,
+      "first_seen": "2026-11-07T22:12:28Z",
+      "price_history": [
+        {
+          "price": 1320,
+          "at": "2026-11-07T22:12:28Z"
+        },
+        {
+          "price": 1760,
+          "at": "2026-12-13T18:16:10Z"
+        },
+        {
+          "price": 1320,
+          "at": "2026-12-15T05:31:04Z"
+        },
+        {
+          "price": 1760,
+          "at": "2026-12-26T15:06:48Z"
         }
       ],
       "category": "Монітори",
@@ -5953,24 +5937,6 @@
   "events": [
     {
       "type": "new",
-      "name": "Монітор Samsung s24c450",
-      "url": "https://tehnoskarb.ua/montor-samsung-s24c450/m5189787",
-      "price": 1840,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-15T05:31:04Z"
-    },
-    {
-      "type": "new",
-      "name": "Монітор Lg l1952t-bf",
-      "url": "https://tehnoskarb.ua/montor-lg-l1952t-bf/m5180598",
-      "price": 400,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-15T05:31:04Z"
-    },
-    {
-      "type": "new",
       "name": "Монітор Samsung s24d366gai",
       "url": "https://tehnoskarb.ua/montor-samsung-s24d366gai/m5167999",
       "price": 2990,
@@ -7786,6 +7752,25 @@
       "city": "Кам`янське",
       "category": "Монітори",
       "at": "2026-12-26T08:19:29Z"
+    },
+    {
+      "type": "sold",
+      "name": "Монітор Samsung p2050n",
+      "url": "https://tehnoskarb.ua/montor-samsung-p2050n/m4705688",
+      "price": 720,
+      "city": "Кам`янське",
+      "category": "Монітори",
+      "at": "2026-12-26T15:06:48Z"
+    },
+    {
+      "type": "rise",
+      "name": "Монітор Samsung s24e450bl",
+      "url": "https://tehnoskarb.ua/montor-samsung-s24e450bl/m5085465",
+      "price_old": 1320,
+      "price_new": 1760,
+      "city": "Київ",
+      "category": "Монітори",
+      "at": "2026-12-26T15:06:48Z"
     }
   ],
   "config": {
