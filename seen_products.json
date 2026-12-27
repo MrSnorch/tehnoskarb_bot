@@ -204,8 +204,8 @@
   },
   "https://tehnoskarb.ua/montor-asus-mb16ace/m5195905": {
     "name": "Монітор Asus mb16ace",
-    "price_min": 6600,
-    "price_max": 6600,
+    "price_min": 5940,
+    "price_max": 5940,
     "city": "Київ",
     "addresses": [
       "м. Київ, Міхновського Миколи б-р, 25"
@@ -226,6 +226,10 @@
       {
         "price": 6600,
         "at": "2026-12-09T22:17:19Z"
+      },
+      {
+        "price": 5940,
+        "at": "2026-12-27T09:55:21Z"
       }
     ],
     "details_failures": 0,
@@ -1013,8 +1017,8 @@
   },
   "https://tehnoskarb.ua/montor-acer-nitro-xv253qxbmiiprzx/m5143202": {
     "name": "Монітор Acer nitro xv253qxbmiiprzx",
-    "price_min": 6500,
-    "price_max": 6500,
+    "price_min": 5850,
+    "price_max": 5850,
     "city": "Київ",
     "addresses": [
       "м. Київ, Лятошинського Композитора вул, 14"
@@ -1027,6 +1031,10 @@
       {
         "price": 6500,
         "at": "2026-11-07T22:12:28Z"
+      },
+      {
+        "price": 5850,
+        "at": "2026-12-27T09:55:21Z"
       }
     ],
     "details_failures": 0,
@@ -2934,7 +2942,7 @@
     "addresses": [
       "м. Київ, Княжий Затон вул, 2/30"
     ],
-    "offers_count": 3,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-25T02:57:22Z",
@@ -5975,27 +5983,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-25T16:19:31Z"
   },
-  "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aqml5a/m5183357": {
-    "name": "Монітор Asus tuf gaming vg27aqml5a",
-    "price_min": 9720,
-    "price_max": 9720,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Щербаківського Данила вул, 45"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-25T16:19:31Z",
-    "price_history": [
-      {
-        "price": 9720,
-        "at": "2026-12-25T16:19:31Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-25T16:19:31Z"
-  },
   "https://tehnoskarb.ua/montor-lg-27ud58/m5200110": {
     "name": "Монітор Lg 27ud58",
     "price_min": 5770,
@@ -6184,5 +6171,47 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-26T19:35:04Z"
+  },
+  "https://tehnoskarb.ua/montor-asus-vy249hf/m5210333": {
+    "name": "Монітор Asus vy249hf",
+    "price_min": 3210,
+    "price_max": 3210,
+    "city": "Білгород-Дністровський",
+    "addresses": [
+      "м. Білгород-Дністровський, Українська вул, 73"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-27T09:55:21Z",
+    "price_history": [
+      {
+        "price": 3210,
+        "at": "2026-12-27T09:55:21Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-27T09:55:21Z"
+  },
+  "https://tehnoskarb.ua/montor-viewsonic-vx3218-pc-mhd/m5210030": {
+    "name": "Монітор Viewsonic vx3218-pc-mhd",
+    "price_min": 7500,
+    "price_max": 7500,
+    "city": "Львів",
+    "addresses": [
+      "м. Львів, Червоної Калини просп, 121"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-27T09:55:21Z",
+    "price_history": [
+      {
+        "price": 7500,
+        "at": "2026-12-27T09:55:21Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-27T09:55:21Z"
   }
 }
