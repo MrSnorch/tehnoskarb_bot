@@ -2052,13 +2052,13 @@
   },
   "https://tehnoskarb.ua/montor-acer-b246hyl/m5181698": {
     "name": "Монітор Acer b246hyl",
-    "price_min": 1800,
+    "price_min": 1790,
     "price_max": 1800,
     "city": "Київ",
     "addresses": [
       "м. Київ, Тулузи вул, 2/58"
     ],
-    "offers_count": 1,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-12T20:17:08Z",
@@ -2070,6 +2070,10 @@
       {
         "price": 1800,
         "at": "2026-12-23T15:57:49Z"
+      },
+      {
+        "price": 1790,
+        "at": "2026-12-28T08:46:43Z"
       }
     ],
     "details_failures": 0,
@@ -5366,27 +5370,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-22T07:49:28Z"
   },
-  "https://tehnoskarb.ua/montor-samsung-s24d590l/m5207418": {
-    "name": "Монітор Samsung s24d590l",
-    "price_min": 1920,
-    "price_max": 1920,
-    "city": "Київ",
-    "addresses": [
-      "м. Київ, Тихого Олекси вул, 40/16"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-12-22T15:38:23Z",
-    "price_history": [
-      {
-        "price": 1920,
-        "at": "2026-12-22T15:38:23Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-12-22T15:38:23Z"
-  },
   "https://tehnoskarb.ua/montor-dell-p2212/m5209570": {
     "name": "Монітор Dell p2212",
     "price_min": 1190,
@@ -6167,5 +6150,26 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2026-12-27T21:17:02Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-p2050n/m4705688": {
+    "name": "Монітор Samsung p2050n",
+    "price_min": 720,
+    "price_max": 720,
+    "city": "Кам`янське",
+    "addresses": [
+      "м. Кам`янське, Ринкова вул, 4"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2026-12-28T08:46:43Z",
+    "price_history": [
+      {
+        "price": 720,
+        "at": "2026-12-28T08:46:43Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2026-12-28T08:46:43Z"
   }
 }
