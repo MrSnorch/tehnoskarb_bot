@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T19:52:44Z",
+  "updated_at": "2026-12-29T02:49:47Z",
   "stats": {
-    "total": 256,
-    "avg_price": 4390,
+    "total": 259,
+    "avg_price": 4422,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -1875,7 +1875,7 @@
       "addresses": [
         "м. Петропавлівська Борщагівка, Петропавлівська вул, 14"
       ],
-      "offers": 10,
+      "offers": 9,
       "first_seen": "2026-11-20T23:16:19Z",
       "price_history": [
         {
@@ -2043,6 +2043,34 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Asus vp228",
+      "url": "https://tehnoskarb.ua/montor-asus-vp228/m5145192",
+      "price_min": 1280,
+      "price_max": 1350,
+      "city": "Мукачево",
+      "addresses": [
+        "м. Мукачево, Мостова вул, 1/2"
+      ],
+      "offers": 2,
+      "first_seen": "2026-11-09T23:30:39Z",
+      "price_history": [
+        {
+          "price": 1280,
+          "at": "2026-11-09T23:30:39Z"
+        },
+        {
+          "price": 1350,
+          "at": "2026-12-24T15:52:22Z"
+        },
+        {
+          "price": 1280,
+          "at": "2026-12-29T02:49:26Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung s22a300n",
       "url": "https://tehnoskarb.ua/montor-samsung-s22a300n/m5091704",
       "price_min": 1300,
@@ -2094,30 +2122,6 @@
         {
           "price": 1320,
           "at": "2026-12-26T19:35:04Z"
-        }
-      ],
-      "category": "Монітори",
-      "category_emoji": "🖥"
-    },
-    {
-      "name": "Монітор Asus vp228",
-      "url": "https://tehnoskarb.ua/montor-asus-vp228/m5145192",
-      "price_min": 1350,
-      "price_max": 1350,
-      "city": "Мукачево",
-      "addresses": [
-        "м. Мукачево, Мостова вул, 1/2"
-      ],
-      "offers": 1,
-      "first_seen": "2026-11-09T23:30:39Z",
-      "price_history": [
-        {
-          "price": 1280,
-          "at": "2026-11-09T23:30:39Z"
-        },
-        {
-          "price": 1350,
-          "at": "2026-12-24T15:52:22Z"
         }
       ],
       "category": "Монітори",
@@ -3642,6 +3646,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Asus va24ehe",
+      "url": "https://tehnoskarb.ua/montor-asus-va24ehe/m5058770",
+      "price_min": 2910,
+      "price_max": 2910,
+      "city": "Софіївська Борщагівка",
+      "addresses": [
+        "м. Софіївська Борщагівка, Шалімова Академіка вул, 61"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-29T02:49:26Z",
+      "price_history": [
+        {
+          "price": 2910,
+          "at": "2026-12-29T02:49:26Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Samsung c24f390fhi",
       "url": "https://tehnoskarb.ua/montor-samsung-c24f390fhi/m5112717",
       "price_min": 2950,
@@ -4498,6 +4522,26 @@
         {
           "price": 5100,
           "at": "2026-12-06T09:17:43Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Asus tuf gaming vg249ql3a",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg249ql3a/m5204502",
+      "price_min": 5110,
+      "price_max": 5110,
+      "city": "Хмельницький",
+      "addresses": [
+        "м. Хмельницький, Проскурівська вул, 109"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-29T02:49:26Z",
+      "price_history": [
+        {
+          "price": 5110,
+          "at": "2026-12-29T02:49:26Z"
         }
       ],
       "category": "Монітори",
@@ -5475,6 +5519,26 @@
       "category_emoji": "🖥"
     },
     {
+      "name": "Монітор Asus tuf gaming vg34vql3a",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg34vql3a/m5204503",
+      "price_min": 13320,
+      "price_max": 13320,
+      "city": "Хмельницький",
+      "addresses": [
+        "м. Хмельницький, Проскурівська вул, 109"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-29T02:49:26Z",
+      "price_history": [
+        {
+          "price": 13320,
+          "at": "2026-12-29T02:49:26Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
       "name": "Монітор Asus mb16awp",
       "url": "https://tehnoskarb.ua/montor-asus-mb16awp/m5197416",
       "price_min": 13600,
@@ -5924,44 +5988,6 @@
     }
   ],
   "events": [
-    {
-      "type": "new",
-      "name": "Монітор Philips 247e3l",
-      "url": "https://tehnoskarb.ua/montor-philips-247e3l/m5207612",
-      "price": 1630,
-      "city": "Кам`янське",
-      "category": "Монітори",
-      "at": "2026-12-18T10:58:33Z"
-    },
-    {
-      "type": "drop",
-      "name": "Монітор Samsung c27r500fhi",
-      "url": "https://tehnoskarb.ua/montor-samsung-c27r500fhi/m5200371",
-      "price_old": 3910,
-      "price_new": 3700,
-      "city": "Одеса",
-      "category": "Монітори",
-      "at": "2026-12-18T10:58:33Z"
-    },
-    {
-      "type": "rise",
-      "name": "Монітор Dell u2412m",
-      "url": "https://tehnoskarb.ua/montor-dell-u2412m/m5000090",
-      "price_old": 1360,
-      "price_new": 1510,
-      "city": "Петропавлівська Борщагівка",
-      "category": "Монітори",
-      "at": "2026-12-18T10:58:33Z"
-    },
-    {
-      "type": "sold",
-      "name": "Монітор Asus vw223b",
-      "url": "https://tehnoskarb.ua/montor-asus-vw223b/m5176386",
-      "price": 560,
-      "city": "Тернопіль",
-      "category": "Монітори",
-      "at": "2026-12-18T16:41:37Z"
-    },
     {
       "type": "sold",
       "name": "Монітор Fujitsu b22t",
@@ -7758,6 +7784,43 @@
       "city": "Бердичів",
       "category": "Монітори",
       "at": "2026-12-28T19:52:00Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Asus tuf gaming vg249ql3a",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg249ql3a/m5204502",
+      "price": 5110,
+      "city": "Хмельницький",
+      "category": "Монітори",
+      "at": "2026-12-29T02:49:26Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Asus tuf gaming vg34vql3a",
+      "url": "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg34vql3a/m5204503",
+      "price": 13320,
+      "city": "Хмельницький",
+      "category": "Монітори",
+      "at": "2026-12-29T02:49:26Z"
+    },
+    {
+      "type": "drop",
+      "name": "Монітор Asus vp228",
+      "url": "https://tehnoskarb.ua/montor-asus-vp228/m5145192",
+      "price_old": 1350,
+      "price_new": 1280,
+      "city": "Мукачево",
+      "category": "Монітори",
+      "at": "2026-12-29T02:49:26Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Asus va24ehe",
+      "url": "https://tehnoskarb.ua/montor-asus-va24ehe/m5058770",
+      "price": 2910,
+      "city": "Софіївська Борщагівка",
+      "category": "Монітори",
+      "at": "2026-12-29T02:49:26Z"
     }
   ],
   "config": {
