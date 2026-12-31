@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T17:45:25Z",
+  "updated_at": "2026-12-31T23:15:46Z",
   "stats": {
-    "total": 259,
-    "avg_price": 4298,
+    "total": 260,
+    "avg_price": 4285,
     "min_price": 160,
     "max_price": 42000,
     "cities": [
@@ -1286,6 +1286,26 @@
         {
           "price": 780,
           "at": "2026-12-25T08:43:34Z"
+        }
+      ],
+      "category": "Монітори",
+      "category_emoji": "🖥"
+    },
+    {
+      "name": "Монітор Lg e2251s",
+      "url": "https://tehnoskarb.ua/montor-lg-e2251s/m5129433",
+      "price_min": 780,
+      "price_max": 780,
+      "city": "Житомир",
+      "addresses": [
+        "м. Житомир, Довженко Олександра вул, 44"
+      ],
+      "offers": 1,
+      "first_seen": "2026-12-31T23:15:35Z",
+      "price_history": [
+        {
+          "price": 780,
+          "at": "2026-12-31T23:15:35Z"
         }
       ],
       "category": "Монітори",
@@ -5996,15 +6016,6 @@
   "events": [
     {
       "type": "new",
-      "name": "Монітор Acer sa242yh1bi",
-      "url": "https://tehnoskarb.ua/montor-acer-sa242yh1bi/m5171916",
-      "price": 2190,
-      "city": "Київ",
-      "category": "Монітори",
-      "at": "2026-12-20T15:06:12Z"
-    },
-    {
-      "type": "new",
       "name": "Монітор Asus zenscreen mb169ck",
       "url": "https://tehnoskarb.ua/montor-asus-zenscreen-mb169ck/m5165306",
       "price": 2700,
@@ -7830,6 +7841,15 @@
       "city": "Київ",
       "category": "Монітори",
       "at": "2026-12-31T17:45:01Z"
+    },
+    {
+      "type": "new",
+      "name": "Монітор Lg e2251s",
+      "url": "https://tehnoskarb.ua/montor-lg-e2251s/m5129433",
+      "price": 780,
+      "city": "Житомир",
+      "category": "Монітори",
+      "at": "2026-12-31T23:15:35Z"
     }
   ],
   "config": {
