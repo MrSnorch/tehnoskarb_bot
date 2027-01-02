@@ -239,43 +239,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-11-07T22:12:28Z"
   },
-  "https://tehnoskarb.ua/montor-samsung-odyssey-g5-s27fg532ei/m5195218": {
-    "name": "Монітор Samsung odyssey g5 s27fg532ei",
-    "price_min": 5880,
-    "price_max": 5880,
-    "city": "Рівне",
-    "addresses": [
-      "м. Рівне, Чорновола В`ячеслава вул, 12-А"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2026-11-07T22:12:28Z",
-    "price_history": [
-      {
-        "price": 7030,
-        "at": "2026-11-07T22:12:28Z"
-      },
-      {
-        "price": 6700,
-        "at": "2026-11-10T21:23:38Z"
-      },
-      {
-        "price": 5590,
-        "at": "2026-11-27T23:40:13Z"
-      },
-      {
-        "price": 6700,
-        "at": "2026-12-03T19:50:33Z"
-      },
-      {
-        "price": 5880,
-        "at": "2026-12-11T21:15:15Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2026-11-07T22:12:28Z"
-  },
   "https://tehnoskarb.ua/montor-asus-tuf-gaming-vg27aqml1a/m5195228": {
     "name": "Монітор Asus tuf gaming vg27aqml1a",
     "price_min": 10600,
@@ -820,13 +783,13 @@
   },
   "https://tehnoskarb.ua/montor-eizo-flexscan-ev2430/m5145889": {
     "name": "Монітор Eizo flexscan ev2430",
-    "price_min": 2400,
+    "price_min": 2920,
     "price_max": 2920,
     "city": "Хмельницький",
     "addresses": [
       "м. Хмельницький, Кам`янецька вул, 11"
     ],
-    "offers_count": 5,
+    "offers_count": 4,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-07T22:12:28Z",
@@ -834,6 +797,10 @@
       {
         "price": 2400,
         "at": "2026-11-07T22:12:28Z"
+      },
+      {
+        "price": 2920,
+        "at": "2027-01-02T20:34:49Z"
       }
     ],
     "details_failures": 0,
@@ -1750,13 +1717,13 @@
   },
   "https://tehnoskarb.ua/montor-asus-vp228/m5145192": {
     "name": "Монітор Asus vp228",
-    "price_min": 1280,
+    "price_min": 1350,
     "price_max": 1500,
     "city": "Мукачево",
     "addresses": [
       "м. Мукачево, Мостова вул, 1/2"
     ],
-    "offers_count": 3,
+    "offers_count": 2,
     "category": "Монітори",
     "category_emoji": "🖥",
     "first_seen": "2026-11-09T23:30:39Z",
@@ -1772,6 +1739,10 @@
       {
         "price": 1280,
         "at": "2026-12-29T02:49:26Z"
+      },
+      {
+        "price": 1350,
+        "at": "2027-01-02T20:34:49Z"
       }
     ],
     "details_failures": 0,
@@ -5878,27 +5849,6 @@
     "details_failures": 0,
     "details_last_attempt": "2026-12-31T23:15:35Z"
   },
-  "https://tehnoskarb.ua/montor-asus-vc239he/m5189138": {
-    "name": "Монітор Asus vc239he",
-    "price_min": 1920,
-    "price_max": 1920,
-    "city": "Рівне",
-    "addresses": [
-      "м. Рівне, Соборна вул, 63"
-    ],
-    "offers_count": 1,
-    "category": "Монітори",
-    "category_emoji": "🖥",
-    "first_seen": "2027-01-01T12:23:04Z",
-    "price_history": [
-      {
-        "price": 1920,
-        "at": "2027-01-01T12:23:04Z"
-      }
-    ],
-    "details_failures": 0,
-    "details_last_attempt": "2027-01-01T12:23:04Z"
-  },
   "https://tehnoskarb.ua/montor-dell-ultrasharp-1905fp/m5131285": {
     "name": "Монітор Dell ultrasharp 1905fp",
     "price_min": 860,
@@ -5919,5 +5869,26 @@
     ],
     "details_failures": 0,
     "details_last_attempt": "2027-01-01T12:23:04Z"
+  },
+  "https://tehnoskarb.ua/montor-samsung-odyssey-g5-c27g55tqb/m5180698": {
+    "name": "Монітор Samsung odyssey g5 c27g55tqb",
+    "price_min": 5700,
+    "price_max": 5700,
+    "city": "Черкаси",
+    "addresses": [
+      "м. Черкаси, Сумгаїтська вул, 14"
+    ],
+    "offers_count": 1,
+    "category": "Монітори",
+    "category_emoji": "🖥",
+    "first_seen": "2027-01-02T20:34:49Z",
+    "price_history": [
+      {
+        "price": 5700,
+        "at": "2027-01-02T20:34:49Z"
+      }
+    ],
+    "details_failures": 0,
+    "details_last_attempt": "2027-01-02T20:34:49Z"
   }
 }
